@@ -30,5 +30,6 @@ describe('AartiPDF content, SEO slugs & variant integrity', () => {
     });
     expect(typ).toContain('Puja Booklet Contents');
     expect(typ).toContain('AartiPDF.in');
+    expect(typ).toContain('#link("https://atharvamahamuni.github.io/pdf-booklet-maker/")');
   });
 });
