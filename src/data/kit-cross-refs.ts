@@ -2,7 +2,7 @@ import type { CrossSiteKitRef } from '../types/devotional';
 
 export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
   {
-    slug: 'ganpati-atharvashirsha',
+    slug: 'ganpati-atharvashirsha-pdf',
     domain: 'mantrapdf',
     titleEn: 'Sri Ganapati Atharvashirsha (Opening & Moola Mantra)',
     titleHi: 'श्री गणपति अथर्वशीर्ष (प्रारंभ व मूल मंत्र)',
@@ -21,7 +21,7 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
     ],
   },
   {
-    slug: 'gayatri-mantra',
+    slug: 'gayatri-mantra-pdf',
     domain: 'mantrapdf',
     titleEn: 'Gayatri Mantra',
     titleHi: 'गायत्री मंत्र',
@@ -39,7 +39,7 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
     ],
   },
   {
-    slug: 'mahamrityunjaya-mantra',
+    slug: 'mahamrityunjaya-mantra-pdf',
     domain: 'mantrapdf',
     titleEn: 'Mahamrityunjaya Mantra',
     titleHi: 'महामृत्युंजय मंत्र',
@@ -57,7 +57,25 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
     ],
   },
   {
-    slug: 'haripath',
+    slug: 'sri-suktam-pdf',
+    domain: 'mantrapdf',
+    titleEn: 'Sri Suktam (Opening Rigvedic Verse)',
+    titleHi: 'श्री सूक्तम',
+    titleMr: 'श्री सूक्त',
+    originLanguage: 'sa',
+    segments: [
+      {
+        id: 'ss-kit',
+        label: 'Rik 1',
+        hi: 'हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् । चन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ १ ॥',
+        mr: 'हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् । चन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ १ ॥',
+        hinglish: 'Hiranyavarnam harinim suvarna-rajata-srajam, Chandram hiranmayim Lakshmim Jatavedo ma avaha.',
+        en: 'O Agni, invoke for me golden-hued Goddess Lakshmi, radiant as the moon.',
+      },
+    ],
+  },
+  {
+    slug: 'haripath-abhang-pdf',
     domain: 'bhajanpdf',
     titleEn: 'Haripath (Abhang 1 — Sant Dnyaneshwar)',
     titleHi: 'हरिपाठ (अभंग १ — संत ज्ञानेश्वर)',

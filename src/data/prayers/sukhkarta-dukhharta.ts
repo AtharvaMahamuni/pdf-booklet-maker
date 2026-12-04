@@ -3,26 +3,33 @@ import type { DevotionalDocument } from '../../types/devotional';
 export const sukhkartaDukhharta: DevotionalDocument = {
   id: 'aarti-sukhkarta-dukhharta',
   domain: 'aartipdf',
-  slug: 'sukhkarta-dukhharta',
-  pdfSlug: 'sukhkarta-dukhharta-pdf',
-  aliases: ['ganpati aarti marathi', 'sukhkarta dukhharta aarti'],
+  slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
+  aliases: ['ganpati aarti marathi pdf', 'sukhkarta dukhharta aarti pdf', 'ganpati aarti'],
   category: 'aarti',
   originLanguage: 'mr',
   deitySlugs: ['ganesh'],
   festivalSlugs: ['ganeshotsav', 'mahashivratri', 'navratri'],
   dayOfWeek: ['tuesday', 'wednesday'],
-  variantSlugs: ['jai-ganesh-deva'],
+  variantSlugs: ['ganesh-ji-ki-aarti-pdf'],
   composer: 'Samartha Ramdas Swami',
   recitationMinutes: 2,
   titles: {
     hi: 'सुखकर्ता दुःखहर्ता (गणपति आरती)',
     mr: 'सुखकर्ता दुःखहर्ता (गणपती आरती)',
     hinglish: 'Sukhkarta Dukhharta (Ganpati Aarti)',
-    en: 'Sukhkarta Dukhharta — Marathi Ganpati Aarti',
+    en: 'Sukhkarta Dukhharta Ganpati Aarti PDF',
+  },
+  seoTitles: {
+    en: 'Sukhkarta Dukhharta Ganpati Aarti PDF — Marathi, Hindi & Meaning | AartiPDF',
+    hi: 'सुखकर्ता दुःखहर्ता गणपति आरती PDF (हिंदी व मराठी अर्थ सहित) | AartiPDF',
+    mr: 'सुखकर्ता दुःखहर्ता गणपती आरती मराठी PDF (संपूर्ण व अर्थ) | AartiPDF',
+    hinglish: 'Sukhkarta Dukhharta Ganpati Aarti PDF in Marathi, Hindi & Hinglish | AartiPDF',
   },
   seoDescriptions: {
-    main: 'Read Sukhkarta Dukhharta Ganpati Aarti in Marathi, Hindi, Hinglish, and English with Bhavarth, Ghanti/Shankh audio, and hands-free teleprompter.',
-    pdf: 'Download crisp vector Sukhkarta Dukhharta PDF in Marathi Balbodh, Hindi, Hinglish, or dual-language A4 print with custom family header.',
+    en: 'Read and download Sukhkarta Dukhharta Ganpati Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English with Bhavarth and custom family print.',
+    hi: 'समर्थ रामदास रचित सुखकर्ता दुःखहर्ता गणपति आरती हिंदी, मराठी व हिंग्लिश अर्थ सहित पढ़ें एवं A4 PDF डाउनलोड करें।',
+    mr: 'समर्थ रामदास स्वामी रचित संपूर्ण सुखकर्ता दुःखहर्ता गणपती आरती मराठी बाळबोध PDF अर्थ व घंटी-शंखासह डाउनलोड करा.',
+    hinglish: 'Sukhkarta Dukhharta Ganpati Aarti lyrics aur free PDF Marathi, Hindi aur Hinglish mein download karein.',
   },
   segments: [
     {
@@ -63,19 +70,19 @@ export const sukhkartaDukhharta: DevotionalDocument = {
   ritualContext: {
     whenToRecite:
       'Always sung first at the start of any Marathi or household Aarti sequence — before Shiv, Devi, or Vitthal Aartis and before Mantra Pushpanjali.',
-    traditionalSequenceNextSlug: 'lavthavti-vikrala',
+    traditionalSequenceNextSlug: 'lavthavti-vikrala-shiv-aarti-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
-        slug: 'ganpati-atharvashirsha',
-        label: 'Pair with Ganpati Atharvashirsha on MantraPDF.in',
-        url: 'https://mantrapdf.in/ganpati-atharvashirsha',
+        slug: 'ganpati-atharvashirsha-pdf',
+        label: 'Pair with Ganpati Atharvashirsha on MantraPDF',
+        url: 'https://atharvamahamuni.github.io/pdf-generator/ganpati-atharvashirsha-pdf/',
       },
       {
         domain: 'bhajanpdf',
-        slug: 'haripath',
-        label: 'Continue with Haripath on BhajanPDF.in',
-        url: 'https://bhajanpdf.in/haripath',
+        slug: 'haripath-abhang-pdf',
+        label: 'Continue with Haripath on BhajanPDF',
+        url: 'https://atharvamahamuni.github.io/pdf-print-studio/haripath-abhang-pdf/',
       },
     ],
     scienceAndMindfulnessNote:

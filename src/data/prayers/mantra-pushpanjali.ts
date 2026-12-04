@@ -3,9 +3,8 @@ import type { DevotionalDocument } from '../../types/devotional';
 export const mantraPushpanjali: DevotionalDocument = {
   id: 'aarti-mantra-pushpanjali',
   domain: 'aartipdf',
-  slug: 'mantra-pushpanjali',
-  pdfSlug: 'mantra-pushpanjali-pdf',
-  aliases: ['yajnena yajnamayajanta', 'mantrapushpanjali'],
+  slug: 'mantra-pushpanjali-pdf',
+  aliases: ['yajnena yajnamayajanta', 'mantrapushpanjali pdf'],
   category: 'aarti',
   originLanguage: 'sa',
   deitySlugs: ['ganesh', 'shiva', 'devi'],
@@ -16,11 +15,19 @@ export const mantraPushpanjali: DevotionalDocument = {
     hi: 'मन्त्रपुष्पाञ्जलि',
     mr: 'मंत्रपुष्पांजली',
     hinglish: 'Mantra Pushpanjali',
-    en: 'Mantra Pushpanjali — Closing Puja Sequence',
+    en: 'Mantra Pushpanjali PDF — Closing Sequence',
+  },
+  seoTitles: {
+    en: 'Mantra Pushpanjali PDF — Sanskrit, Marathi & Meaning | AartiPDF',
+    hi: 'मन्त्रपुष्पाञ्जलि PDF (संपूर्ण संस्कृत व हिंदी अर्थ) | AartiPDF',
+    mr: 'मंत्रपुष्पांजली मराठी PDF (संपूर्ण आरती शेवट) | AartiPDF',
+    hinglish: 'Mantra Pushpanjali Lyrics & PDF in Hindi, Marathi & Hinglish | AartiPDF',
   },
   seoDescriptions: {
-    main: 'Read complete Mantra Pushpanjali (Om Yajnena Yajnamayajanta) in Devanagari, Marathi, Hinglish, and English to conclude any Aarti sequence.',
-    pdf: 'Download vector Mantra Pushpanjali PDF standalone or bundled at the end of your Aarti Puja booklet.',
+    en: 'Read and download Mantra Pushpanjali PDF (Om Yajnena Yajnamayajanta) in Sanskrit, Marathi, Hinglish, and English.',
+    hi: 'आरती के समापन हेतु संपूर्ण मन्त्रपुष्पाञ्जलि (ॐ यज्ञेन यज्ञमयजन्त) हिंदी व संस्कृत अर्थ सहित PDF डाउनलोड करें।',
+    mr: 'आरतीच्या शेवटी म्हटली जाणारी संपूर्ण मंत्रपुष्पांजली मराठी, संस्कृत व हिंग्लिशमध्ये वाचा आणि PDF डाउनलोड करा.',
+    hinglish: 'Mantra Pushpanjali lyrics aur PDF Hinglish, Hindi aur Marathi mein download karein.',
   },
   segments: [
     {
@@ -47,15 +54,15 @@ export const mantraPushpanjali: DevotionalDocument = {
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
-        slug: 'ganpati-atharvashirsha',
-        label: 'Begin Puja with Ganpati Atharvashirsha on MantraPDF.in',
-        url: 'https://mantrapdf.in/ganpati-atharvashirsha',
+        slug: 'ganpati-atharvashirsha-pdf',
+        label: 'Begin Puja with Ganpati Atharvashirsha on MantraPDF',
+        url: 'https://atharvamahamuni.github.io/pdf-generator/ganpati-atharvashirsha-pdf/',
       },
       {
         domain: 'bhajanpdf',
-        slug: 'haripath',
-        label: 'Continue with Haripath on BhajanPDF.in',
-        url: 'https://bhajanpdf.in/haripath',
+        slug: 'haripath-abhang-pdf',
+        label: 'Continue with Haripath on BhajanPDF',
+        url: 'https://atharvamahamuni.github.io/pdf-print-studio/haripath-abhang-pdf/',
       },
     ],
     scienceAndMindfulnessNote: 'Concludes the energetic clapping and singing of Aarti with grounded stillness and gratitude.',

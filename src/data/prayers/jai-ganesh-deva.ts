@@ -3,26 +3,33 @@ import type { DevotionalDocument } from '../../types/devotional';
 export const jaiGaneshDeva: DevotionalDocument = {
   id: 'aarti-jai-ganesh-deva',
   domain: 'aartipdf',
-  slug: 'jai-ganesh-deva',
-  pdfSlug: 'jai-ganesh-deva-pdf',
-  aliases: ['ganesh aarti hindi', 'jai ganesh jai ganesh deva'],
+  slug: 'ganesh-ji-ki-aarti-pdf',
+  aliases: ['ganesh ji ki aarti', 'ganesh ji ki aarti pdf', 'jai ganesh jai ganesh deva'],
   category: 'aarti',
   originLanguage: 'hi',
   deitySlugs: ['ganesh'],
   festivalSlugs: ['ganeshotsav'],
   dayOfWeek: ['tuesday', 'wednesday'],
-  variantSlugs: ['sukhkarta-dukhharta'],
+  variantSlugs: ['sukhkarta-dukhharta-ganpati-aarti-pdf'],
   composer: 'Traditional Hindi Aarti',
   recitationMinutes: 2,
   titles: {
-    hi: 'जय गणेश जय गणेश देवा (गणेश आरती)',
+    hi: 'गणेश जी की आरती (जय गणेश देवा)',
     mr: 'जय गणेश जय गणेश देवा (गणपती आरती)',
-    hinglish: 'Jai Ganesh Jai Ganesh Deva',
-    en: 'Jai Ganesh Deva — Hindi Ganpati Aarti',
+    hinglish: 'Ganesh Ji Ki Aarti (Jai Ganesh Deva)',
+    en: 'Ganesh Ji Ki Aarti PDF — Jai Ganesh Deva',
+  },
+  seoTitles: {
+    en: 'Ganesh Ji Ki Aarti PDF — Jai Ganesh Deva Lyrics & Print | AartiPDF',
+    hi: 'गणेश जी की आरती PDF — जय गणेश देवा (हिंदी अर्थ सहित) | AartiPDF',
+    mr: 'जय गणेश देवा गणपती आरती PDF (मराठी व हिंदी) | AartiPDF',
+    hinglish: 'Ganesh Ji Ki Aarti — Jai Ganesh Deva Lyrics & PDF Download | AartiPDF',
   },
   seoDescriptions: {
-    main: 'Read Jai Ganesh Jai Ganesh Deva Aarti in Hindi, Marathi, Hinglish, and English with Bhavarth and instant Marathi variant tab.',
-    pdf: 'Download Jai Ganesh Deva Aarti PDF in Hindi, Hinglish, or dual-language A4 print for daily puja and Ganeshotsav.',
+    en: 'Read and download Ganesh Ji Ki Aarti PDF (Jai Ganesh Jai Ganesh Deva) in Hindi, Hinglish, Marathi, and English with instant A4 vector print.',
+    hi: 'गणेश जी की आरती (जय गणेश जय गणेश देवा) संपूर्ण हिंदी बोल, भावार्थ व प्रिंट-रेडी PDF के साथ पढ़ें व डाउनलोड करें।',
+    mr: 'जय गणेश जय गणेश देवा आरती मराठी, हिंदी व हिंग्लिशमध्ये वाचा आणि तात्काळ A4 PDF डाउनलोड करा.',
+    hinglish: 'Ganesh Ji Ki Aarti (Jai Ganesh Jai Ganesh Deva) lyrics Hinglish, Hindi aur Marathi mein padhein aur free PDF download karein.',
   },
   segments: [
     {
@@ -47,13 +54,13 @@ export const jaiGaneshDeva: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Sung at the opening of daily Hindi household pujas and Ganesh Chaturthi gatherings.',
-    traditionalSequenceNextSlug: 'om-jai-shiv-omkara',
+    traditionalSequenceNextSlug: 'shiv-ji-ki-aarti-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
-        slug: 'ganpati-atharvashirsha',
-        label: 'Pair with Ganpati Atharvashirsha on MantraPDF.in',
-        url: 'https://mantrapdf.in/ganpati-atharvashirsha',
+        slug: 'ganpati-atharvashirsha-pdf',
+        label: 'Pair with Ganpati Atharvashirsha on MantraPDF',
+        url: 'https://atharvamahamuni.github.io/pdf-generator/ganpati-atharvashirsha-pdf/',
       },
     ],
     scienceAndMindfulnessNote:

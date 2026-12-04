@@ -1,14 +1,22 @@
 ---
-import type { DevotionalDocument, LanguageCode } from '../types/devotional';
+import type { DevotionalDocument, LanguageCode, SiteLocale } from '../types/devotional';
+import { LOCALE_READER_DEFAULT, SITE_UI, localizedPath } from '../data/locales';
 import { getPrayerBySlug } from '../data/prayers';
 import { withBase } from '../lib/url';
+import SacredDecor from './SacredDecor.astro';
 
 interface Props {
   doc: DevotionalDocument;
+  locale?: SiteLocale;
 }
 
-const { doc } = Astro.props;
-const defaultLang = (doc.originLanguage === 'mr' ? 'mr' : 'hi') as LanguageCode;
+const { doc, locale = 'en' } = Astro.props;
+const ui = SITE_UI[locale];
+const defaultLang: LanguageCode =
+  locale === 'en'
+    ? (doc.originLanguage === 'mr' ? 'mr' : 'hi')
+    : LOCALE_READER_DEFAULT[locale];
+
 const siblingVariants = (doc.variantSlugs || [])
   .map((s) => getPrayerBySlug(s))
   .filter((v): v is DevotionalDocument => Boolean(v));
@@ -27,7 +35,7 @@ const siblingVariants = (doc.variantSlugs || [])
           {doc.titles.hinglish}
         </span>
         {siblingVariants.map((variant) => (
-          <a href={withBase(`/${variant.slug}`)} class="btn-secondary btn-compact">
+          <a href={withBase(localizedPath(locale, `/${variant.slug}`))} class="btn-secondary btn-compact">
             {variant.titles.hinglish}
           </a>
         ))}
@@ -35,30 +43,31 @@ const siblingVariants = (doc.variantSlugs || [])
     )
   }
 
-  <header style="margin-bottom: 18px;">
+  <header class="sacred-hero" style="margin-bottom: 18px;">
+    <SacredDecor variant="mandala" />
     <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px;">
       <span class="mono-badge" style="text-transform: uppercase;">{doc.category}</span>
       <span class="mono-badge">{doc.recitationMinutes} min read</span>
       {doc.composer && <span style="font-size: 0.875rem; color: var(--color-muted);">{doc.composer}</span>}
     </div>
 
-    <h1 class="deva-title" data-title-lang="hi" lang="hi" hidden={defaultLang !== 'hi'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.2vw, 2.25rem);">
+    <h1 class="deva-title" data-title-lang="hi" lang="hi" hidden={defaultLang !== 'hi'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.4vw, 2.35rem);">
       {doc.titles.hi}
     </h1>
-    <h1 class="deva-title" data-title-lang="mr" lang="mr" hidden={defaultLang !== 'mr'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.2vw, 2.25rem);">
+    <h1 class="deva-title" data-title-lang="mr" lang="mr" hidden={defaultLang !== 'mr'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.4vw, 2.35rem);">
       {doc.titles.mr}
     </h1>
-    <h1 data-title-lang="hinglish" hidden={defaultLang !== 'hinglish'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.1rem);">
+    <h1 data-title-lang="hinglish" hidden={defaultLang !== 'hinglish'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.15rem);">
       {doc.titles.hinglish}
     </h1>
-    <h1 data-title-lang="en" hidden={defaultLang !== 'en'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.1rem);">
+    <h1 data-title-lang="en" hidden={defaultLang !== 'en'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.15rem);">
       {doc.titles.en}
     </h1>
     <p style="margin: 0; font-size: 0.9375rem; color: var(--color-body);">{doc.titles.en}</p>
   </header>
 
   <div class="no-print" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 16px;">
-    <div class="segmented-tabs" role="group" aria-label="Language switcher">
+    <div class="segmented-tabs" role="group" aria-label="Verse script switcher">
       <button type="button" class="seg-btn" data-set-lang="hi" aria-pressed={defaultLang === 'hi'}>हिंदी</button>
       <button type="button" class="seg-btn" data-set-lang="mr" aria-pressed={defaultLang === 'mr'}>मराठी</button>
       <button type="button" class="seg-btn" data-set-lang="hinglish" aria-pressed={defaultLang === 'hinglish'}>Hinglish</button>
@@ -67,44 +76,32 @@ const siblingVariants = (doc.variantSlugs || [])
 
     <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
       <button type="button" id="toggle-meaning" class="btn-secondary btn-compact" aria-pressed="false">
-        + Meaning
+        {ui.meaningToggle}
       </button>
-      <a href={withBase(`/${doc.pdfSlug}`)} class="btn-primary btn-compact">
-        Vector PDF
+      <a href="#pdf-download-section" class="btn-primary btn-compact">
+        {ui.downloadPdfCta} ↓
       </a>
     </div>
   </div>
 
   <div>
     {
-      doc.segments.map((seg) => (
-        <article class="segment-card">
+      doc.segments.map((seg, idx) => (
+        <article class="segment-card" style={`animation-delay: ${Math.min(idx * 45, 240)}ms;`}>
           <div class="segment-header">
             <span style="font-size: 0.8125rem; font-weight: 600; color: var(--color-muted);">
               {seg.label || 'Verse'}
             </span>
           </div>
           <div class="segment-body">
-            <div class="verse-lang deva-verse" data-lang="hi" lang="hi">
-              <p class="verse-text-pre">{seg.hi}</p>
-            </div>
-            <div class="verse-lang deva-verse" data-lang="mr" lang="mr">
-              <p class="verse-text-pre">{seg.mr}</p>
-            </div>
-            <div class="verse-lang latin-verse" data-lang="hinglish" lang="en">
-              <p class="verse-text-pre">{seg.hinglish}</p>
-            </div>
-            <div class="verse-lang latin-verse" data-lang="en" lang="en">
-              <p class="verse-text-pre">{seg.en}</p>
-            </div>
+            <div class="verse-lang deva-verse" data-lang="hi" lang="hi"><p class="verse-text-pre">{seg.hi}</p></div>
+            <div class="verse-lang deva-verse" data-lang="mr" lang="mr"><p class="verse-text-pre">{seg.mr}</p></div>
+            <div class="verse-lang latin-verse" data-lang="hinglish" lang="hi-Latn"><p class="verse-text-pre">{seg.hinglish}</p></div>
+            <div class="verse-lang latin-verse" data-lang="en" lang="en"><p class="verse-text-pre">{seg.en}</p></div>
             {(seg.bhavarth_hi || seg.bhavarth_mr || seg.en) && (
               <div class="bhavarth-box" hidden>
-                {seg.bhavarth_hi && (
-                  <p lang="hi" style="margin: 0 0 6px;"><strong>भावार्थ (हिन्दी): </strong>{seg.bhavarth_hi}</p>
-                )}
-                {seg.bhavarth_mr && (
-                  <p lang="mr" style="margin: 0 0 6px;"><strong>भावार्थ (मराठी): </strong>{seg.bhavarth_mr}</p>
-                )}
+                {seg.bhavarth_hi && <p lang="hi" style="margin: 0 0 6px;"><strong>भावार्थ (हिन्दी): </strong>{seg.bhavarth_hi}</p>}
+                {seg.bhavarth_mr && <p lang="mr" style="margin: 0 0 6px;"><strong>भावार्थ (मराठी): </strong>{seg.bhavarth_mr}</p>}
                 <p style="margin: 0;"><strong>English Meaning: </strong>{seg.en}</p>
               </div>
             )}

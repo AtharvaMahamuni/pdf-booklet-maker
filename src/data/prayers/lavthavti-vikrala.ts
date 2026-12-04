@@ -3,26 +3,33 @@ import type { DevotionalDocument } from '../../types/devotional';
 export const lavthavtiVikrala: DevotionalDocument = {
   id: 'aarti-lavthavti-vikrala',
   domain: 'aartipdf',
-  slug: 'lavthavti-vikrala',
-  pdfSlug: 'lavthavti-vikrala-pdf',
-  aliases: ['shiv aarti marathi', 'lavthavti vikrala'],
+  slug: 'lavthavti-vikrala-shiv-aarti-pdf',
+  aliases: ['shiv aarti marathi pdf', 'lavthavti vikrala', 'shankarachi aarti'],
   category: 'aarti',
   originLanguage: 'mr',
   deitySlugs: ['shiva'],
   festivalSlugs: ['mahashivratri', 'ganeshotsav'],
   dayOfWeek: ['monday', 'saturday'],
-  variantSlugs: ['om-jai-shiv-omkara'],
+  variantSlugs: ['shiv-ji-ki-aarti-pdf'],
   composer: 'Samartha Ramdas Swami',
   recitationMinutes: 2,
   titles: {
     hi: 'लवथवती विक्राळा (शिव आरती)',
     mr: 'लवथवती विक्राळा (शंकराची आरती)',
     hinglish: 'Lavthavti Vikrala (Shiv Aarti)',
-    en: 'Lavthavti Vikrala — Marathi Shiv Aarti',
+    en: 'Lavthavti Vikrala Shiv Aarti PDF',
+  },
+  seoTitles: {
+    en: 'Lavthavti Vikrala Shiv Aarti PDF — Marathi, Hindi & Meaning | AartiPDF',
+    hi: 'लवथवती विक्राळा शिव आरती PDF (हिंदी व मराठी अर्थ) | AartiPDF',
+    mr: 'लवथवती विक्राळा शंकराची आरती मराठी PDF (संपूर्ण) | AartiPDF',
+    hinglish: 'Lavthavti Vikrala Shiv Aarti PDF in Marathi & Hinglish | AartiPDF',
   },
   seoDescriptions: {
-    main: 'Read Lavthavti Vikrala Shiv Aarti in Marathi, Hindi, Hinglish, and English with Bhavarth and Om Jai Shiv Omkara variant tab.',
-    pdf: 'Download vector Lavthavti Vikrala Shiv Aarti PDF in Marathi Balbodh, Hindi, or dual-language A4 format.',
+    en: 'Read and download Lavthavti Vikrala Shiv Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English with Bhavarth.',
+    hi: 'समर्थ रामदास रचित लवथवती विक्राळा शिव आरती हिंदी, मराठी व हिंग्लिश में पढ़ें और PDF डाउनलोड करें।',
+    mr: 'समर्थ रामदास स्वामी रचित लवथवती विक्राळा शंकराची आरती मराठी बाळबोध PDF अर्थ व घंटी-शंखासह डाउनलोड करा.',
+    hinglish: 'Lavthavti Vikrala Shiv Aarti lyrics aur free PDF Marathi, Hindi aur Hinglish mein download karein.',
   },
   segments: [
     {
@@ -47,13 +54,13 @@ export const lavthavtiVikrala: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Traditionally sung immediately after Ganpati Aarti during Monday Shiva puja, Mahashivratri, and daily Ganeshotsav Aarti sequences.',
-    traditionalSequenceNextSlug: 'durge-durghat-bhari',
+    traditionalSequenceNextSlug: 'durga-mata-ki-aarti-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
-        slug: 'mahamrityunjaya-mantra',
-        label: 'Pair with Mahamrityunjaya Mantra on MantraPDF.in',
-        url: 'https://mantrapdf.in/mahamrityunjaya-mantra',
+        slug: 'mahamrityunjaya-mantra-pdf',
+        label: 'Pair with Mahamrityunjaya Mantra on MantraPDF',
+        url: 'https://atharvamahamuni.github.io/pdf-generator/mahamrityunjaya-mantra-pdf/',
       },
     ],
     scienceAndMindfulnessNote: 'Vibrant poetic imagery paired with steady rhythmic cadence channels emotion into quiet devotion.',

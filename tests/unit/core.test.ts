@@ -2,10 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { PRAYERS } from '../../src/data/prayers';
 import { buildTypstSource, docToPdfRenderDoc } from '../../src/lib/typst-pdf';
 
-describe('AartiPDF content & variant integrity', () => {
-  it('all Aartis have non-empty 4-language verses and valid variant slugs', () => {
+describe('AartiPDF content, SEO slugs & variant integrity', () => {
+  it('all Aartis use -pdf SEO slugs, 4-language verses, and valid variant slugs', () => {
     const slugs = new Set(PRAYERS.map((p) => p.slug));
     for (const doc of PRAYERS) {
+      expect(doc.slug.endsWith('-pdf')).toBe(true);
       expect(doc.segments.length).toBeGreaterThan(0);
       for (const v of doc.variantSlugs || []) {
         expect(slugs.has(v)).toBe(true);

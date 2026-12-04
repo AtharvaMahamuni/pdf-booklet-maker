@@ -3,9 +3,8 @@ import type { DevotionalDocument } from '../../types/devotional';
 export const durgeDurghatBhari: DevotionalDocument = {
   id: 'aarti-durge-durghat-bhari',
   domain: 'aartipdf',
-  slug: 'durge-durghat-bhari',
-  pdfSlug: 'durge-durghat-bhari-pdf',
-  aliases: ['devi aarti marathi', 'durge durghat bhari'],
+  slug: 'durga-mata-ki-aarti-pdf',
+  aliases: ['devi aarti marathi pdf', 'durge durghat bhari', 'durga mata ki aarti'],
   category: 'aarti',
   originLanguage: 'mr',
   deitySlugs: ['devi'],
@@ -14,14 +13,22 @@ export const durgeDurghatBhari: DevotionalDocument = {
   composer: 'Sant Narahari',
   recitationMinutes: 2,
   titles: {
-    hi: 'दुर्गे दुर्घट भारी (देवी आरती)',
+    hi: 'दुर्गे दुर्घट भारी (दुर्गा देवी आरती)',
     mr: 'दुर्गे दुर्घट भारी (देवीची आरती)',
     hinglish: 'Durge Durghat Bhari (Devi Aarti)',
-    en: 'Durge Durghat Bhari — Marathi Devi Aarti',
+    en: 'Durga Mata / Devi Aarti PDF — Durge Durghat Bhari',
+  },
+  seoTitles: {
+    en: 'Durga Mata / Devi Aarti PDF — Durge Durghat Bhari | AartiPDF',
+    hi: 'दुर्गे दुर्घट भारी देवी आरती PDF (हिंदी व मराठी) | AartiPDF',
+    mr: 'दुर्गे दुर्घट भारी देवीची आरती मराठी PDF (संपूर्ण) | AartiPDF',
+    hinglish: 'Durge Durghat Bhari Devi Aarti Lyrics & PDF | AartiPDF',
   },
   seoDescriptions: {
-    main: 'Read Durge Durghat Bhari Devi Aarti in Marathi, Hindi, Hinglish, and English with Bhavarth and instant A4 PDF print.',
-    pdf: 'Download vector Durge Durghat Bhari PDF in Marathi Balbodh, Hindi, or dual-language A4 format for Navratri and Friday puja.',
+    en: 'Read and download Durge Durghat Bhari Devi Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English for Navratri and Friday puja.',
+    hi: 'संत नरहरि रचित दुर्गे दुर्घट भारी देवी आरती हिंदी, मराठी व हिंग्लिश में पढ़ें और PDF डाउनलोड करें।',
+    mr: 'नवरात्री व शुक्रवारसाठी संपूर्ण दुर्गे दुर्घट भारी देवीची आरती मराठी बाळबोध PDF अर्थ व घंटी-शंखासह डाउनलोड करा.',
+    hinglish: 'Durge Durghat Bhari (Devi Aarti) lyrics aur free PDF Marathi, Hindi aur Hinglish mein download karein.',
   },
   segments: [
     {
@@ -46,13 +53,13 @@ export const durgeDurghatBhari: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Sung during Navratri, Fridays, and as the third standard prayer in Marathi Aarti sequences.',
-    traditionalSequenceNextSlug: 'mantra-pushpanjali',
+    traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
-        slug: 'shri-suktam',
-        label: 'Pair with Shri Suktam on MantraPDF.in',
-        url: 'https://mantrapdf.in/shri-suktam',
+        slug: 'sri-suktam-pdf',
+        label: 'Pair with Sri Suktam on MantraPDF',
+        url: 'https://atharvamahamuni.github.io/pdf-generator/sri-suktam-pdf/',
       },
     ],
     scienceAndMindfulnessNote: 'Evokes reassurance and emotional surrender, easing anticipatory anxiety.',
