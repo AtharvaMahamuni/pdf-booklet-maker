@@ -1,0 +1,81 @@
+import type { CrossSiteKitRef } from '../types/devotional';
+
+export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
+  {
+    slug: 'ganpati-atharvashirsha',
+    domain: 'mantrapdf',
+    titleEn: 'Sri Ganapati Atharvashirsha (Opening & Moola Mantra)',
+    titleHi: 'श्री गणपति अथर्वशीर्ष (प्रारंभ व मूल मंत्र)',
+    titleMr: 'श्री गणपती अथर्वशीर्ष (प्रारंभ व मूळ मंत्र)',
+    originLanguage: 'sa',
+    segments: [
+      {
+        id: 'ga-kit-1',
+        label: 'Shanti Mantra & Opening',
+        hi: 'ॐ भद्रं कर्णेभिः शृणुयाम देवाः । भद्रं पश्येमाक्षभिर्यजत्राः ॥\nनमस्ते गणपतये । त्वमेव प्रत्यक्षं तत्त्वमसि ।\nॐ गं गणपतये नमः ॥',
+        mr: 'ॐ भद्रं कर्णेभिः शृणुयाम देवाः । भद्रं पश्येमाक्षभिर्यजत्राः ॥\nनमस्ते गणपतये । त्वमेव प्रत्यक्षं तत्त्वमसि ।\nॐ गं गणपतये नमः ॥',
+        hinglish:
+          'Om bhadram karnebhih shrunuyama devah, bhadram pashyema-akshabhir-yajatrah.\nNamaste Ganapataye. Tvam-eva pratyaksham tattvam-asi.\nOm Gam Ganapataye Namah.',
+        en: 'May we hear and see what is auspicious. Salutations to Ganapati — You alone are the manifest Reality. Om Gam Ganapataye Namah.',
+      },
+    ],
+  },
+  {
+    slug: 'gayatri-mantra',
+    domain: 'mantrapdf',
+    titleEn: 'Gayatri Mantra',
+    titleHi: 'गायत्री मंत्र',
+    titleMr: 'गायत्री मंत्र',
+    originLanguage: 'sa',
+    segments: [
+      {
+        id: 'gayatri-kit',
+        label: 'Rigveda 3.62.10',
+        hi: 'ॐ भूर्भुवः स्वः । तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि । धियो यो नः प्रचोदयात् ॥',
+        mr: 'ॐ भूर्भुवः स्वः । तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि । धियो यो नः प्रचोदयात् ॥',
+        hinglish: 'Om Bhur Bhuvah Svah, Tat-savitur varenyam bhargo devasya dhimahi, Dhiyo yo nah prachodayat.',
+        en: 'We meditate upon the supreme radiance of Savitur; may That illumine our intellect.',
+      },
+    ],
+  },
+  {
+    slug: 'mahamrityunjaya-mantra',
+    domain: 'mantrapdf',
+    titleEn: 'Mahamrityunjaya Mantra',
+    titleHi: 'महामृत्युंजय मंत्र',
+    titleMr: 'महामृत्युंजय मंत्र',
+    originLanguage: 'sa',
+    segments: [
+      {
+        id: 'mm-kit',
+        label: 'Rigveda 7.59.12',
+        hi: 'ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात् ॥',
+        mr: 'ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात् ॥',
+        hinglish: 'Om Tryambakam yajamahe sugandhim pushtivardhanam, Urvarukam-iva bandhanan-mrityor-mukshiya ma-amritat.',
+        en: 'We worship the Three-Eyed Shiva; like a ripened fruit effortlessly freed from its vine, liberate us from fear toward immortality.',
+      },
+    ],
+  },
+  {
+    slug: 'haripath',
+    domain: 'bhajanpdf',
+    titleEn: 'Haripath (Abhang 1 — Sant Dnyaneshwar)',
+    titleHi: 'हरिपाठ (अभंग १ — संत ज्ञानेश्वर)',
+    titleMr: 'हरिपाठ (अभंग १ — संत ज्ञानेश्वर)',
+    originLanguage: 'mr',
+    segments: [
+      {
+        id: 'hp-kit',
+        label: 'Abhang 1',
+        hi: 'देवाचिये द्वारीं उभा क्षणभरी । तेणें मुक्ति चारी साधियेल्या ॥ १ ॥\nहरि मुखें म्हणा हरि मुखें म्हणा । पुण्याची गणना कोण करीं ॥ २ ॥',
+        mr: 'देवाचिये द्वारीं उभा क्षणभरी । तेणें मुक्ति चारी साधियेल्या ॥ १ ॥\nहरि मुखें म्हणा हरि मुखें म्हणा । पुण्याची गणना कोण करीं ॥ २ ॥',
+        hinglish: 'Devachiye dvari ubha kshanabhari, tene mukti chari sadhiyelya. Hari mukhe mhana Hari mukhe mhana, punyachi ganana kon kari.',
+        en: 'Standing even for a moment at the Divine threshold grants the fourfold liberation; chant Hari with joy.',
+      },
+    ],
+  },
+];
+
+export function getCrossSiteKitRef(slug: string): CrossSiteKitRef | undefined {
+  return CROSS_SITE_KIT_REFS.find((item) => item.slug === slug);
+}

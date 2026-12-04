@@ -1,0 +1,33 @@
+import { describe, expect, it } from 'vitest';
+import { PRAYERS } from '../../src/data/prayers';
+import { buildTypstSource, docToPdfRenderDoc } from '../../src/lib/typst-pdf';
+
+describe('AartiPDF content & variant integrity', () => {
+  it('all Aartis have non-empty 4-language verses and valid variant slugs', () => {
+    const slugs = new Set(PRAYERS.map((p) => p.slug));
+    for (const doc of PRAYERS) {
+      expect(doc.segments.length).toBeGreaterThan(0);
+      for (const v of doc.variantSlugs || []) {
+        expect(slugs.has(v)).toBe(true);
+      }
+      for (const seg of doc.segments) {
+        expect(seg.hi.trim().length).toBeGreaterThan(0);
+        expect(seg.mr.trim().length).toBeGreaterThan(0);
+        expect(seg.hinglish.trim().length).toBeGreaterThan(0);
+        expect(seg.en.trim().length).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('builds multi-Aarti sequence PDF source', () => {
+    const typ = buildTypstSource({
+      docs: [docToPdfRenderDoc(PRAYERS[0]), docToPdfRenderDoc(PRAYERS[2]), docToPdfRenderDoc(PRAYERS[5])],
+      primaryLang: 'mr',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      siteBrand: 'AartiPDF.in',
+    });
+    expect(typ).toContain('Puja Booklet Contents');
+    expect(typ).toContain('AartiPDF.in');
+  });
+});

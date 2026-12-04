@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PdfCustomizer from '../components/PdfCustomizer.astro';
+import { PRAYERS } from '../data/prayers';
+import { SITE_CONFIG } from '../data/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: `${SITE_CONFIG.brandName} Puja Sequence Bundler`,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Any',
+  url: `${SITE_CONFIG.canonicalOrigin}/booklet-builder`,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+};
+---
+
+<BaseLayout
+  title={`Puja Sequence PDF Booklet Builder | ${SITE_CONFIG.brandName}`}
+  description="Bundle Ganpati Aarti, Shiv Aarti, Devi Aarti, Mantra Pushpanjali, and MantraPDF/BhajanPDF items into one crisp vector A4 booklet."
+  canonicalPath="/booklet-builder"
+  jsonLd={jsonLd}
+  activeNav="builder"
+>
+  <PdfCustomizer
+    title="Puja Sequence PDF Booklet Bundler"
+    subtitle="Assemble traditional Aarti sequences in order, add a personalized family or society header, and download a vector A4 PDF."
+    initialDocs={[PRAYERS[0], PRAYERS[2], PRAYERS[5]]}
+    allDomainDocs={PRAYERS}
+    isBookletBuilder={true}
+    defaultAvartanGrid={false}
+  />
+</BaseLayout>

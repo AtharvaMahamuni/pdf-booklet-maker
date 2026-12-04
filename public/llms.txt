@@ -1,0 +1,12 @@
+# AartiPDF.in
+
+> Distraction-free Hindu Aarti reader, Puja Sequence Bundler, Deity Variant Tabs, and 100% client-side Devanagari vector PDF generator across Hindi, Marathi, Hinglish, and English.
+
+## Key Pages
+- https://aartipdf.in/sukhkarta-dukhharta — Ganpati Aarti (Marathi) with Hindi/Hinglish/English
+- https://aartipdf.in/jai-ganesh-deva — Ganpati Aarti (Hindi)
+- https://aartipdf.in/lavthavti-vikrala — Shiv Aarti (Marathi)
+- https://aartipdf.in/om-jai-shiv-omkara — Shiv Aarti (Hindi)
+- https://aartipdf.in/durge-durghat-bhari — Devi / Durga Aarti (Marathi)
+- https://aartipdf.in/mantra-pushpanjali — Closing Mantra Pushpanjali
+- https://aartipdf.in/booklet-builder — Puja Sequence PDF Booklet Bundler
