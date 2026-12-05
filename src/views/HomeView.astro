@@ -8,19 +8,34 @@ import { FESTIVALS } from '../data/festivals';
 import { SITE_CONFIG } from '../data/site';
 import { SITE_UI, localizedPath } from '../data/locales';
 import type { SiteLocale } from '../types/devotional';
-import { withBase } from '../lib/url';
+import { resolveCanonicalUrl, withBase } from '../lib/url';
 
 interface Props {
   locale: SiteLocale;
 }
 const { locale } = Astro.props;
 const ui = SITE_UI[locale];
+const homeUrl = resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, '/'));
+const homeFaqs = [
+  {
+    q: 'Are Ganesh Ji Ki Aarti, Shiv Aarti, and Devi Aarti PDFs free to print?',
+    a: 'Yes. You can read every Aarti on screen or bundle multiple Aartis with a custom family header and download a crisp A4 PDF without ads or sign-ups.',
+  },
+  {
+    q: 'Which Aarti comes first in traditional puja: Sukhkarta Dukhharta or Jai Ganesh Deva?',
+    a: 'Marathi pujas start with Sukhkarta Dukhharta followed by Lavthavti Vikrala and Durge Durghat Bhari, while Hindi households commonly sing Jai Ganesh Deva and Om Jai Shiv Omkara before Mantra Pushpanjali.',
+  },
+  {
+    q: 'Can elders read larger Hindi and Marathi text in low light?',
+    a: 'Yes. Tap A+ in the top bar for larger text, switch to Night (Sandhya) mode for reduced glare, or enlarge the PDF font size before printing.',
+  },
+];
 const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: SITE_CONFIG.brandName,
-    url: `${SITE_CONFIG.canonicalOrigin}${localizedPath(locale, '/')}`,
+    url: homeUrl,
     description: ui.homeSeoDesc,
   },
   {
@@ -124,5 +139,17 @@ const jsonLd = [
         BhajanPDF: Haripath &amp; Abhangs →
       </a>
     </div>
+  </section>
+
+  <section aria-labelledby="home-faq-heading" style="max-width: 720px; margin: 28px auto 0; padding-top: 22px; border-top: 1px solid var(--color-hairline-soft);">
+    <h2 id="home-faq-heading" style="margin: 0 0 10px; font-weight: 400; font-size: 1.25rem;">
+      Common Questions
+    </h2>
+    {homeFaqs.map((item) => (
+      <article style="border-bottom: 1px solid var(--color-hairline-soft); padding: 10px 0;">
+        <h3 style="margin: 0 0 4px; font-weight: 600; font-size: 0.96875rem; color: var(--color-ink);">{item.q}</h3>
+        <p style="margin: 0; font-size: 0.9rem; color: var(--color-body); line-height: 1.6;">{item.a}</p>
+      </article>
+    ))}
   </section>
 </BaseLayout>
