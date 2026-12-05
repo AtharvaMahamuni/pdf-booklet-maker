@@ -16,13 +16,13 @@ export const durgeDurghatBhari: DevotionalDocument = {
     hi: 'दुर्गे दुर्घट भारी (दुर्गा देवी आरती)',
     mr: 'दुर्गे दुर्घट भारी (देवीची आरती)',
     hinglish: 'Durge Durghat Bhari (Devi Aarti)',
-    en: 'Durga Mata / Devi Aarti PDF — Durge Durghat Bhari',
+    en: 'Durga Mata / Devi Aarti PDF: Durge Durghat Bhari',
   },
   seoTitles: {
-    en: 'Durga Mata / Devi Aarti PDF — Durge Durghat Bhari | AartiPDF',
-    hi: 'दुर्गे दुर्घट भारी देवी आरती PDF (हिंदी व मराठी) | AartiPDF',
+    en: 'Durga Mata Devi Aarti PDF: Durge Durghat Bhari Lyrics & Print | AartiPDF',
+    hi: 'दुर्गे दुर्घट भारी देवी आरती PDF: हिंदी व मराठी पाठ | AartiPDF',
     mr: 'दुर्गे दुर्घट भारी देवीची आरती मराठी PDF (संपूर्ण) | AartiPDF',
-    hinglish: 'Durge Durghat Bhari Devi Aarti Lyrics & PDF | AartiPDF',
+    hinglish: 'Durge Durghat Bhari Devi Aarti Lyrics & Free PDF | AartiPDF',
   },
   seoDescriptions: {
     en: 'Read and download Durge Durghat Bhari Devi Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English for Navratri and Friday puja.',
@@ -65,4 +65,26 @@ export const durgeDurghatBhari: DevotionalDocument = {
     scienceAndMindfulnessNote: 'Evokes reassurance and emotional surrender, easing anticipatory anxiety.',
     sourceNote: 'Composed by Sant Narahari.',
   },
+  qa: [
+    {
+      question: 'Which Durga Mata Aarti is on this page?',
+      answer:
+        'This page presents the classic Marathi Devi Aarti "Durge Durghat Bhari Tujvin Sansari", composed by Sant Narahari and sung across Maharashtra during Navratri, Fridays, and daily Ganeshotsav Aarti sequences.',
+    },
+    {
+      question: 'Who wrote Durge Durghat Bhari and what does it mean?',
+      answer:
+        'Sant Narahari composed these three stanzas (signed "Narahari tallin jhala padapankaja-lesha"), turning to Maa Durga as Mother of the helpless (Anathanathe Ambe) for protection, clarity, and courage through life hardships.',
+    },
+    {
+      question: 'When should Durge Durghat Bhari be sung in household Aarti?',
+      answer:
+        'Sing it on Tuesdays, Fridays, Ashtami, all nine nights of Navratri, and as the third Aarti following Ganpati and Shiv Aarti before concluding with Mantra Pushpanjali.',
+    },
+    {
+      question: 'Can I download Durge Durghat Bhari PDF in Marathi Balbodh and Hinglish?',
+      answer:
+        'Yes. Switch between Marathi Balbodh, Hindi, Hinglish, and English tabs above, or download a single Aarti sheet or Navratri booklet PDF below.',
+    },
+  ],
 };

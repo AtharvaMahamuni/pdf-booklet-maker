@@ -17,17 +17,17 @@ export const jaiGaneshDeva: DevotionalDocument = {
     hi: 'गणेश जी की आरती (जय गणेश देवा)',
     mr: 'जय गणेश जय गणेश देवा (गणपती आरती)',
     hinglish: 'Ganesh Ji Ki Aarti (Jai Ganesh Deva)',
-    en: 'Ganesh Ji Ki Aarti PDF — Jai Ganesh Deva',
+    en: 'Ganesh Ji Ki Aarti PDF: Jai Ganesh Deva',
   },
   seoTitles: {
-    en: 'Ganesh Ji Ki Aarti PDF — Jai Ganesh Deva Lyrics & Print | AartiPDF',
-    hi: 'गणेश जी की आरती PDF — जय गणेश देवा (हिंदी अर्थ सहित) | AartiPDF',
-    mr: 'जय गणेश देवा गणपती आरती PDF (मराठी व हिंदी) | AartiPDF',
-    hinglish: 'Ganesh Ji Ki Aarti — Jai Ganesh Deva Lyrics & PDF Download | AartiPDF',
+    en: 'Ganesh Ji Ki Aarti PDF: Jai Ganesh Deva Lyrics, Vidhi & Print | AartiPDF',
+    hi: 'गणेश जी की आरती PDF: जय गणेश देवा (संपूर्ण बोल, विधि व अर्थ) | AartiPDF',
+    mr: 'जय गणेश देवा गणपती आरती PDF (मराठी व हिंदी पाठ) | AartiPDF',
+    hinglish: 'Ganesh Ji Ki Aarti Lyrics: Jai Ganesh Deva & Free PDF | AartiPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Ganesh Ji Ki Aarti PDF (Jai Ganesh Jai Ganesh Deva) in Hindi, Hinglish, Marathi, and English with instant A4 vector print.',
-    hi: 'गणेश जी की आरती (जय गणेश जय गणेश देवा) संपूर्ण हिंदी बोल, भावार्थ व प्रिंट-रेडी PDF के साथ पढ़ें व डाउनलोड करें।',
+    en: 'Read and download Ganesh Ji Ki Aarti PDF (Jai Ganesh Jai Ganesh Deva) in Hindi, Hinglish, Marathi, and English with puja vidhi guide and crisp A4 print.',
+    hi: 'गणेश जी की आरती (जय गणेश जय गणेश देवा) संपूर्ण हिंदी बोल, आरती विधि और प्रिंट-रेडी PDF के साथ पढ़ें व डाउनलोड करें।',
     mr: 'जय गणेश जय गणेश देवा आरती मराठी, हिंदी व हिंग्लिशमध्ये वाचा आणि तात्काळ A4 PDF डाउनलोड करा.',
     hinglish: 'Ganesh Ji Ki Aarti (Jai Ganesh Jai Ganesh Deva) lyrics Hinglish, Hindi aur Marathi mein padhein aur free PDF download karein.',
   },
@@ -66,4 +66,26 @@ export const jaiGaneshDeva: DevotionalDocument = {
     scienceAndMindfulnessNote:
       'Repetitive chorus lines make group participation effortless for children and elders alike.',
   },
+  qa: [
+    {
+      question: 'What is the difference between Jai Ganesh Deva and Sukhkarta Dukhharta?',
+      answer:
+        'Both are traditional Ganesh Aartis. Jai Ganesh Jai Ganesh Deva is the classic Hindi Aarti sung across North and Central India, while Sukhkarta Dukhharta (by Samartha Ramdas Swami) is the traditional Marathi Ganpati Aarti sung at the start of Maharashtra pujas.',
+    },
+    {
+      question: 'How and at what time should Ganesh Ji Ki Aarti be performed (vidhi & samay)?',
+      answer:
+        'After daily puja and offering modak, fruit, or flowers, light a ghee or camphor lamp and rotate the aarti plate slowly clockwise while standing and singing. Morning aarti follows sunrise worship, and evening sandhya aarti is commonly sung around dusk.',
+    },
+    {
+      question: 'What should be chanted after Ganesh Ji Ki Aarti?',
+      answer:
+        'Conclude the Aarti with Mantra Pushpanjali (holding flowers), offer flowers at the altar, perform Pradakshina (slow circumambulation or bowing in place), and recite a short forgiveness prayer (Kshama Prarthana).',
+    },
+    {
+      question: 'Can I print Ganesh Ji Ki Aarti in large text for elders and temple groups?',
+      answer:
+        'Yes. Open the PDF Customizer below to choose a larger font size, pick Hindi, Hinglish, or Dual-Language layout, and download a crisp A4 PDF sheet.',
+    },
+  ],
 };

@@ -16,7 +16,7 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
         mr: 'ॐ भद्रं कर्णेभिः शृणुयाम देवाः । भद्रं पश्येमाक्षभिर्यजत्राः ॥\nनमस्ते गणपतये । त्वमेव प्रत्यक्षं तत्त्वमसि ।\nॐ गं गणपतये नमः ॥',
         hinglish:
           'Om bhadram karnebhih shrunuyama devah, bhadram pashyema-akshabhir-yajatrah.\nNamaste Ganapataye. Tvam-eva pratyaksham tattvam-asi.\nOm Gam Ganapataye Namah.',
-        en: 'May we hear and see what is auspicious. Salutations to Ganapati — You alone are the manifest Reality. Om Gam Ganapataye Namah.',
+        en: 'May we hear and see what is auspicious. Salutations to Ganapati: You alone are the manifest Reality. Om Gam Ganapataye Namah.',
       },
     ],
   },
@@ -77,9 +77,9 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
   {
     slug: 'haripath-abhang-pdf',
     domain: 'bhajanpdf',
-    titleEn: 'Haripath (Abhang 1 — Sant Dnyaneshwar)',
-    titleHi: 'हरिपाठ (अभंग १ — संत ज्ञानेश्वर)',
-    titleMr: 'हरिपाठ (अभंग १ — संत ज्ञानेश्वर)',
+    titleEn: 'Haripath (Abhang 1: Sant Dnyaneshwar)',
+    titleHi: 'हरिपाठ (अभंग १: संत ज्ञानेश्वर)',
+    titleMr: 'हरिपाठ (अभंग १: संत ज्ञानेश्वर)',
     originLanguage: 'mr',
     segments: [
       {

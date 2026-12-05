@@ -20,8 +20,8 @@ export const lavthavtiVikrala: DevotionalDocument = {
     en: 'Lavthavti Vikrala Shiv Aarti PDF',
   },
   seoTitles: {
-    en: 'Lavthavti Vikrala Shiv Aarti PDF — Marathi, Hindi & Meaning | AartiPDF',
-    hi: 'लवथवती विक्राळा शिव आरती PDF (हिंदी व मराठी अर्थ) | AartiPDF',
+    en: 'Lavthavti Vikrala Shiv Aarti PDF: Marathi, Hindi & Meaning | AartiPDF',
+    hi: 'लवथवती विक्राळा शिव आरती PDF: हिंदी व मराठी अर्थ | AartiPDF',
     mr: 'लवथवती विक्राळा शंकराची आरती मराठी PDF (संपूर्ण) | AartiPDF',
     hinglish: 'Lavthavti Vikrala Shiv Aarti PDF in Marathi & Hinglish | AartiPDF',
   },
@@ -39,7 +39,7 @@ export const lavthavtiVikrala: DevotionalDocument = {
       mr: 'लवथवती विक्राळा ब्रह्मांडी माळा । विषें कंठ काळा त्रिनेत्रीं ज्वाळा ॥\nलावण्यसुंदर मस्तकीं बाळा । तेथुनियां जल निर्मळ वाहे झुळझूळां ॥ १ ॥\n\nजय देव जय देव जय श्रीशंकरा । आरती ओवाळूं तुज कर्पूरगौरा ॥ ध्रु० ॥',
       hinglish:
         'Lavthavti vikrala brahmandi mala, vishe kantha kala trinetri jvala.\nLavanya-sundar mastaki bala, tethuniya jal nirmal vahe jhuljhula. (1)\n\nJai dev jai dev jai Shri Shankara, aarti ovalun tuj Karpuragaura.',
-      en: 'Adorned with cosmic garlands, dark-throated from holding the poison, radiant with three fiery eyes, yet serene with the crescent moon and pure Ganga flowing gently from His matted locks—we wave the camphor flame before Lord Shankara.',
+      en: 'Adorned with cosmic garlands, dark-throated from holding the poison, radiant with three fiery eyes, yet serene with the crescent moon and pure Ganga flowing gently from His matted locks: we wave the camphor flame before Lord Shankara.',
       bhavarth_mr: 'ब्रह्मांडाची माळ गळ्यात, विषामुळे निळा कंठ, तिसऱ्या नेत्रात तेज व मस्तकी चंद्र-गंगा शोभणाऱ्या श्रीशंकराची आरती.',
     },
     {
@@ -63,7 +63,29 @@ export const lavthavtiVikrala: DevotionalDocument = {
         url: 'https://atharvamahamuni.github.io/pdf-generator/mahamrityunjaya-mantra-pdf/',
       },
     ],
-    scienceAndMindfulnessNote: 'Vibrant poetic imagery paired with steady rhythmic cadence channels emotion into quiet devotion.',
+    scienceAndMindfulnessNote: 'Clear poetic imagery paired with steady rhythmic cadence channels attention into quiet devotion.',
     sourceNote: 'Composed by Samartha Ramdas Swami.',
   },
+  qa: [
+    {
+      question: 'Who composed Lavthavti Vikrala Shiv Aarti?',
+      answer:
+        'Lavthavti Vikrala Brahmandi Mala was composed in Marathi by 17th-century saint Samartha Ramdas Swami, whose signature line appears in the closing stanza ("Raghukulatilak Ramadasa antari").',
+    },
+    {
+      question: 'What does Nilakantha refer to in Lavthavti Vikrala?',
+      answer:
+        'Stanza 3 recounts the churning of the ocean (Samudra Manthan): when the deadly Halahala poison emerged, Lord Shiva drank and held it in His throat to protect gods and beings alike, becoming revered as Nilakantha.',
+    },
+    {
+      question: 'When is Lavthavti Vikrala sung in daily puja?',
+      answer:
+        'It is sung immediately after Sukhkarta Dukhharta Ganpati Aarti during daily household worship, Mondays, Pradosh evenings, Mahashivratri, and Ganeshotsav Aarti sequences.',
+    },
+    {
+      question: 'Can I bundle Lavthavti Vikrala in a Ganeshotsav Marathi Aarti PDF?',
+      answer:
+        'Yes. Select it alongside Sukhkarta Dukhharta, Durge Durghat Bhari, and Mantra Pushpanjali in the PDF Customizer below to generate one clean A4 booklet.',
+    },
+  ],
 };

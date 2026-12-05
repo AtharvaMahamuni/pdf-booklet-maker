@@ -15,12 +15,12 @@ export const mantraPushpanjali: DevotionalDocument = {
     hi: 'मन्त्रपुष्पाञ्जलि',
     mr: 'मंत्रपुष्पांजली',
     hinglish: 'Mantra Pushpanjali',
-    en: 'Mantra Pushpanjali PDF — Closing Sequence',
+    en: 'Mantra Pushpanjali PDF: Closing Aarti Sequence',
   },
   seoTitles: {
-    en: 'Mantra Pushpanjali PDF — Sanskrit, Marathi & Meaning | AartiPDF',
-    hi: 'मन्त्रपुष्पाञ्जलि PDF (संपूर्ण संस्कृत व हिंदी अर्थ) | AartiPDF',
-    mr: 'मंत्रपुष्पांजली मराठी PDF (संपूर्ण आरती शेवट) | AartiPDF',
+    en: 'Mantra Pushpanjali PDF: Sanskrit, Marathi, Meaning & Print | AartiPDF',
+    hi: 'मन्त्रपुष्पाञ्जलि PDF: संपूर्ण संस्कृत व हिंदी अर्थ | AartiPDF',
+    mr: 'मंत्रपुष्पांजली मराठी PDF: संपूर्ण आरती शेवट | AartiPDF',
     hinglish: 'Mantra Pushpanjali Lyrics & PDF in Hindi, Marathi & Hinglish | AartiPDF',
   },
   seoDescriptions: {
@@ -67,4 +67,26 @@ export const mantraPushpanjali: DevotionalDocument = {
     ],
     scienceAndMindfulnessNote: 'Concludes the energetic clapping and singing of Aarti with grounded stillness and gratitude.',
   },
+  qa: [
+    {
+      question: 'What is Mantra Pushpanjali and why is it chanted after Aarti?',
+      answer:
+        'Mantra Pushpanjali (Om Yajnena Yajnamayajanta) is a Vedic closing prayer chanted standing at the end of Aarti while holding flowers and unbroken rice (akshata) in cupped hands, offered at the deity altar as it ends.',
+    },
+    {
+      question: 'Which Veda is Mantra Pushpanjali taken from?',
+      answer:
+        'The opening verse "Om Yajnena Yajnamayajanta" comes from the Rigveda Purusha Sukta (10.90.16), and the succeeding Rajadhiraja Kubera and Svasti Samrajyam verses appear in the Taittiriya Aranyaka of the Krishna Yajurveda.',
+    },
+    {
+      question: 'What is the meaning of Om Yajnena Yajnamayajanta?',
+      answer:
+        'It recalls how selfless offering upholds cosmic dharma and prays for wise self-governance (Svarajya), lawful prosperity, and harmonious peace across the earth.',
+    },
+    {
+      question: 'Can I include Mantra Pushpanjali at the end of a custom Aarti PDF booklet?',
+      answer:
+        'Yes. Select it together with Ganpati, Shiv, or Devi Aarti in the PDF Customizer below to generate one complete printed ceremony booklet.',
+    },
+  ],
 };

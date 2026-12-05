@@ -62,8 +62,8 @@ export const SITE_UI = {
     meaningToggle: '+ Meaning',
     customizePdfHeading: 'Customize & Download Vector A4 PDF',
     customizePdfSub:
-      'Generate a crisp A4 Aarti sheet or bundle multiple Aartis with a custom family header — 100% client-side.',
-    homeSeoTitle: 'AartiPDF.in — Ganesh Ji Ki Aarti PDF, Shiv Aarti & Puja Booklets',
+      'Generate a crisp A4 Aarti sheet or bundle multiple Aartis with a custom family header, 100% client-side.',
+    homeSeoTitle: 'AartiPDF.in: Ganesh Ji Ki Aarti PDF, Shiv Aarti & Puja Booklets',
     homeSeoDesc:
       'Read and download Ganesh Ji Ki Aarti PDF (Jai Ganesh Deva & Sukhkarta Dukhharta), Shiv Aarti, and Devi Aarti in Hindi, Marathi, Hinglish, and English.',
   },
@@ -88,7 +88,7 @@ export const SITE_UI = {
     customizePdfHeading: 'आरती का वेक्टर A4 PDF डाउनलोड करें',
     customizePdfSub:
       'हिंदी, मराठी, हिंग्लिश या द्विभाषी लेआउट और परिवार के नाम के साथ सुंदर A4 आरती PDF बनाएँ।',
-    homeSeoTitle: 'AartiPDF.in — गणेश जी की आरती PDF, शिव आरती व संपूर्ण आरती संग्रह हिंदी में',
+    homeSeoTitle: 'AartiPDF.in: गणेश जी की आरती PDF, शिव आरती व संपूर्ण आरती संग्रह हिंदी में',
     homeSeoDesc:
       'गणेश जी की आरती (जय गणेश देवा व सुखकर्ता दुःखहर्ता), शिव जी की आरती व मंत्रपुष्पांजलि हिंदी PDF डाउनलोड करें।',
   },
@@ -113,7 +113,7 @@ export const SITE_UI = {
     customizePdfHeading: 'तुमची आरती वेक्टर PDF प्रत डाउनलोड करा',
     customizePdfSub:
       'मराठी बाळबोध, हिंदी किंवा द्विभाषी मांडणीत कौटुंबिक नावासह सुबक A4 PDF तयार करा.',
-    homeSeoTitle: 'AartiPDF.in — सुखकर्ता दुःखहर्ता गणपती आरती मराठी PDF व संपूर्ण आरती संग्रह',
+    homeSeoTitle: 'AartiPDF.in: सुखकर्ता दुःखहर्ता गणपती आरती मराठी PDF व संपूर्ण आरती संग्रह',
     homeSeoDesc:
       'सुखकर्ता दुःखहर्ता गणपती आरती, लवथवती विक्राळा शिव आरती, दुर्गे दुर्घट भारी व मंत्रपुष्पांजली मराठी PDF.',
   },
@@ -125,7 +125,7 @@ export const SITE_UI = {
     homeBadge: '4 Languages · Ganesh Ji Ki Aarti · Instant PDF',
     homeH1: 'Ganesh Ji Ki Aarti, Shiv Aarti & Puja PDF Booklet',
     homeLead:
-      'Padhiye Ganesh Ji Ki Aarti (Jai Ganesh Deva aur Sukhkarta Dukhharta), Shiv Ji Ki Aarti aur Devi Aarti Hinglish, Hindi aur Marathi mein — bina ad ke PDF download karein.',
+      'Padhiye Ganesh Ji Ki Aarti (Jai Ganesh Deva aur Sukhkarta Dukhharta), Shiv Ji Ki Aarti aur Devi Aarti Hinglish, Hindi aur Marathi mein, bina ad ke PDF download karein.',
     sectionMainTitle: 'Prasiddh Aartis (Lyrics + PDF)',
     customBookletLink: 'Complete Puja Aarti PDF Banayein →',
     readAndPdfCta: 'Padhein & PDF',
@@ -138,7 +138,7 @@ export const SITE_UI = {
     customizePdfHeading: 'Custom Aarti Vector PDF Download Karein',
     customizePdfSub:
       'Hinglish, Hindi ya Marathi mein family header ke saath single ya multi-aarti A4 PDF banayein.',
-    homeSeoTitle: 'AartiPDF.in — Ganesh Ji Ki Aarti PDF, Shiv Ji Ki Aarti Lyrics in Hinglish',
+    homeSeoTitle: 'AartiPDF.in: Ganesh Ji Ki Aarti PDF, Shiv Ji Ki Aarti Lyrics in Hinglish',
     homeSeoDesc:
       'Ganesh Ji Ki Aarti (Jai Ganesh Deva), Sukhkarta Dukhharta, Shiv Ji Ki Aarti aur Durga Aarti Hinglish & Hindi PDF free download karein.',
   },

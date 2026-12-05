@@ -17,13 +17,13 @@ export const omJaiShivOmkara: DevotionalDocument = {
     hi: 'शिव जी की आरती (ॐ जय शिव ओंकारा)',
     mr: 'ॐ जय शिव ओंकारा (शिव आरती)',
     hinglish: 'Shiv Ji Ki Aarti (Om Jai Shiv Omkara)',
-    en: 'Shiv Ji Ki Aarti PDF — Om Jai Shiv Omkara',
+    en: 'Shiv Ji Ki Aarti PDF: Om Jai Shiv Omkara',
   },
   seoTitles: {
-    en: 'Shiv Ji Ki Aarti PDF — Om Jai Shiv Omkara Lyrics & Print | AartiPDF',
-    hi: 'शिव जी की आरती PDF — ॐ जय शिव ओंकारा (हिंदी पाठ) | AartiPDF',
+    en: 'Shiv Ji Ki Aarti PDF: Om Jai Shiv Omkara Lyrics & Print | AartiPDF',
+    hi: 'शिव जी की आरती PDF: ॐ जय शिव ओंकारा (संपूर्ण हिंदी पाठ) | AartiPDF',
     mr: 'ॐ जय शिव ओंकारा शिव आरती PDF (मराठी व हिंदी) | AartiPDF',
-    hinglish: 'Shiv Ji Ki Aarti — Om Jai Shiv Omkara Lyrics & PDF | AartiPDF',
+    hinglish: 'Shiv Ji Ki Aarti Lyrics: Om Jai Shiv Omkara & Free PDF | AartiPDF',
   },
   seoDescriptions: {
     en: 'Read and download Shiv Ji Ki Aarti PDF (Om Jai Shiv Omkara) in Hindi, Hinglish, Marathi, and English for Monday and Mahashivratri.',
@@ -64,4 +64,26 @@ export const omJaiShivOmkara: DevotionalDocument = {
     ],
     scienceAndMindfulnessNote: 'Slow, sustained singing of "Om Jai Shiv Omkara" encourages calm communal breathing.',
   },
+  qa: [
+    {
+      question: 'When and how should Shiv Ji Ki Aarti (Om Jai Shiv Omkara) be performed?',
+      answer:
+        'After offering jal (water), bilva patra, or white flowers during Shiva puja, light camphor or a ghee lamp and sing Om Jai Shiv Omkara standing respectfully. It is sung every Monday morning and evening, on Pradosh Vrat, and on Mahashivratri.',
+    },
+    {
+      question: 'What is the difference between Om Jai Shiv Omkara and Lavthavti Vikrala?',
+      answer:
+        'Om Jai Shiv Omkara is the traditional Hindi Shiv Aarti (attributed to the Swami Shivananda tradition), whereas Lavthavti Vikrala is the classic Marathi Shiv Aarti composed by Samartha Ramdas Swami. You can switch between both variants using the pill at the top of this page.',
+    },
+    {
+      question: 'What do Ardhangi Dhara and Panchanan mean in Om Jai Shiv Omkara?',
+      answer:
+        'Ardhangi Dhara honors Shiva as Ardhanarishvara sharing His half with Goddess Parvati (Shakti), while Panchanan praises Sadashiva with five sacred faces symbolizing the five elements and directions.',
+    },
+    {
+      question: 'Can I download Om Jai Shiv Omkara PDF in Hinglish and Hindi?',
+      answer:
+        'Yes. Switch tabs above for Hindi, Hinglish, Marathi, or English meaning, adjust font size if needed, and download an A4 printout below.',
+    },
+  ],
 };

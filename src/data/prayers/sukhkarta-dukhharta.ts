@@ -20,9 +20,9 @@ export const sukhkartaDukhharta: DevotionalDocument = {
     en: 'Sukhkarta Dukhharta Ganpati Aarti PDF',
   },
   seoTitles: {
-    en: 'Sukhkarta Dukhharta Ganpati Aarti PDF — Marathi, Hindi & Meaning | AartiPDF',
-    hi: 'सुखकर्ता दुःखहर्ता गणपति आरती PDF (हिंदी व मराठी अर्थ सहित) | AartiPDF',
-    mr: 'सुखकर्ता दुःखहर्ता गणपती आरती मराठी PDF (संपूर्ण व अर्थ) | AartiPDF',
+    en: 'Sukhkarta Dukhharta Ganpati Aarti PDF: Marathi, Hindi & Meaning | AartiPDF',
+    hi: 'सुखकर्ता दुःखहर्ता गणपति आरती PDF: हिंदी व मराठी अर्थ सहित | AartiPDF',
+    mr: 'सुखकर्ता दुःखहर्ता गणपती आरती मराठी PDF: संपूर्ण व अर्थ | AartiPDF',
     hinglish: 'Sukhkarta Dukhharta Ganpati Aarti PDF in Marathi, Hindi & Hinglish | AartiPDF',
   },
   seoDescriptions: {
@@ -39,7 +39,7 @@ export const sukhkartaDukhharta: DevotionalDocument = {
       mr: 'सुखकर्ता दुःखहर्ता वार्ता विघ्नाची ।\nनुरवी पुरवी प्रेम कृपा जयाची ॥\nसर्वांगी सुंदर उटी शेंदुराची ।\nकंठी झळके माळ मुक्ताफळांची ॥ १ ॥\n\nजय देव जय देव जय मंगलमूर्ती ।\nदर्शनमात्रे मनकामना पुरती ॥ ध्रु० ॥',
       hinglish:
         'Sukhkarta dukhharta varta vighnachi,\nNurvi purvi prem krupa jayachi.\nSarvangi sundar uti shendurachi,\nKanthi jhalke maal muktaphalanchi. (1)\n\nJai dev jai dev jai Mangalmurti,\nDarshan-matre manakamana purti.',
-      en: 'Giver of joy and remover of sorrow, Lord Ganesha dispels obstacles and showers overflowing grace. Adorned with vermilion paste and a pearl necklace—Hail to Mangalmurti, whose mere sight fulfills pure wishes.',
+      en: 'Giver of joy and remover of sorrow, Lord Ganesha dispels obstacles and showers overflowing grace. Adorned with vermilion paste and a pearl necklace: Hail to Mangalmurti, whose mere sight fulfills pure wishes.',
       bhavarth_hi: 'समर्थ रामदास स्वामी द्वारा रचित यह आरती सुख देने वाले, दुःख हरने वाले और मोतियों की माला से सुशोभित मंगलमूर्ति श्री गणेश की स्तुति करती है।',
       bhavarth_mr: 'समर्थ रामदास स्वामी रचित या आरतीत विघ्नहर्त्या, शेंदुराची उटी व मुक्ताफळांची माळ परिधान केलेल्या मंगलमूर्ती गणरायाचे सुंदर वर्णन केले आहे.',
       glossary: [
@@ -63,13 +63,13 @@ export const sukhkartaDukhharta: DevotionalDocument = {
       mr: 'लंबोदर पीतांबर फणिवरबंधना ।\nसरळ सोंड वक्रतुंड त्रिनयना ॥\nदास रामाचा वाट पाहे सदना ।\nसंकटी पावावे निर्वाणी रक्षावे सुरवरवंदना ॥ ३ ॥\n\nजय देव जय देव जय मंगलमूर्ती ।\nदर्शनमात्रे मनकामना पुरती ॥',
       hinglish:
         'Lambodar pitambar phanivar-bandhana,\nSaral sond vakratunda trinayana.\nDas Ramacha vaat pahe sadana,\nSankati pavave nirvani rakshave survar-vandana. (3)\n\nJai dev jai dev jai Mangalmurti,\nDarshan-matre manakamana purti.',
-      en: 'O Lambodara draped in yellow silk with the serpent sash, straight trunk and three eyes — devotee Ramdas awaits You at home; hasten to aid and protect us in moments of crisis.',
+      en: 'O Lambodara draped in yellow silk with the serpent sash, straight trunk and three eyes: devotee Ramdas awaits You at home; hasten to aid and protect us in moments of crisis.',
       bhavarth_mr: 'पितांबर व नागबंध धारण करणाऱ्या त्रिनेत्र गणराया, तुझा दास रामदास घरी वाट पाहत आहे; संकटाच्या वेळी धावून येऊन रक्षण कर.',
     },
   ],
   ritualContext: {
     whenToRecite:
-      'Always sung first at the start of any Marathi or household Aarti sequence — before Shiv, Devi, or Vitthal Aartis and before Mantra Pushpanjali.',
+      'Always sung first at the start of any Marathi or household Aarti sequence, before Shiv, Devi, or Vitthal Aartis and before Mantra Pushpanjali.',
     traditionalSequenceNextSlug: 'lavthavti-vikrala-shiv-aarti-pdf',
     pujaKitPairings: [
       {
@@ -86,7 +86,29 @@ export const sukhkartaDukhharta: DevotionalDocument = {
       },
     ],
     scienceAndMindfulnessNote:
-      'Sung aloud in chorus with rhythmic taal (clap and bronze bell resonance), group Aarti fosters social synchrony and uplifted calm.',
+      'Sung aloud in chorus with steady clap rhythm (taal), group Aarti builds warmth and shared calm across generations.',
     sourceNote: 'Composed by Samartha Ramdas Swami (17th-century Maharashtra tradition).',
   },
+  qa: [
+    {
+      question: 'Who wrote Sukhkarta Dukhharta Ganpati Aarti?',
+      answer:
+        'Sukhkarta Dukhharta Varta Vighnachi was composed in Marathi by 17th-century saint Samartha Ramdas Swami (noted in stanza 3: "Das Ramacha vaat pahe sadana") while visiting the Ashtavinayaka temple at Morgaon.',
+    },
+    {
+      question: 'What is the traditional Marathi Aarti sequence after Sukhkarta Dukhharta?',
+      answer:
+        'Families and Ganeshotsav mandals sing Sukhkarta Dukhharta first, followed by Lavthavti Vikrala (Shiv Aarti), Durge Durghat Bhari (Devi Aarti), Yuge Atthavis (Vitthal Aarti), and finish with Mantra Pushpanjali and Ghalin Lotangan.',
+    },
+    {
+      question: 'What is the simple meaning of Sukhkarta Dukhharta?',
+      answer:
+        'It praises Lord Ganesha as the bestower of happiness and remover of sorrow, describing His vermilion paste (shendur), pearl necklace, diamond crown, and yellow silk attire while asking Him to protect devotees in difficulty.',
+    },
+    {
+      question: 'Can I bundle Sukhkarta Dukhharta with Shiv and Devi Aartis in one PDF?',
+      answer:
+        'Yes. Open the Bundle Thali PDF builder or use the PDF Customizer below to combine Ganpati, Shiv, Devi, and Mantra Pushpanjali into a single printable Marathi or bilingual booklet.',
+    },
+  ],
 };
