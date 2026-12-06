@@ -9,6 +9,16 @@ export const FESTIVALS: FestivalMeta[] = [
     recommendedSlugs: ['sukhkarta-dukhharta-ganpati-aarti-pdf', 'lavthavti-vikrala-shiv-aarti-pdf', 'durga-mata-ki-aarti-pdf', 'mantra-pushpanjali-pdf'],
     guideNote:
       'Bundle all four prayers into one custom family Ganeshotsav PDF booklet so guests and elders can sing together without juggling multiple phones.',
+    quickTable: {
+      caption: 'Traditional Ganeshotsav Household Aarti Sequence',
+      headers: ['Order', 'Aarti', 'Deity', 'Composer'],
+      rows: [
+        ['1', 'Sukhkarta Dukhharta', 'Lord Ganesha', 'Samartha Ramdas Swami'],
+        ['2', 'Lavthavti Vikrala', 'Lord Shiva', 'Samartha Ramdas Swami'],
+        ['3', 'Durge Durghat Bhari', 'Maa Durga', 'Sant Narahari'],
+        ['4', 'Mantra Pushpanjali', 'Closing Flower Offering', 'Rigveda / Taittiriya Aranyaka'],
+      ],
+    },
     qa: [
       {
         question: 'What is the complete Ganeshotsav Aarti order from start to finish?',

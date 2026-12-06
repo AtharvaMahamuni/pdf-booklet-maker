@@ -87,4 +87,27 @@ export const durgeDurghatBhari: DevotionalDocument = {
         'Yes. Switch between Marathi Balbodh, Hindi, Hinglish, and English tabs above, or download a single Aarti sheet or Navratri booklet PDF below.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'दुर्गे दुर्घट भारी देवी आरती किसने लिखी है और कब गाई जाती है?',
+        answer:
+          'संत नरहरि द्वारा रचित यह प्रसिद्ध मराठी देवी आरती नवरात्रि, शुक्रवार और दैनिक आरती क्रम में गाई जाती है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'दुर्गे दुर्घट भारी ही देवीची आरती कोणी लिहिली आणि केव्हा म्हणावी?',
+        answer:
+          'ही आरती संत नरहरी यांनी रचली असून नवरात्रीत, शुक्रवारी तसेच नित्य पूजेत गणपती व शंकराच्या आरतीनंतर म्हटली जाते.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Durge Durghat Bhari aarti kisne likhi hai aur Navratri mein kab padhein?',
+        answer:
+          'Yeh aarti Sant Narahari ne likhi hai. Navratri, Shukrawar aur Ganesh Aarti ke baad iska paath kiya jata hai.',
+      },
+    ],
+  },
 };

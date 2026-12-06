@@ -86,4 +86,32 @@ export const omJaiShivOmkara: DevotionalDocument = {
         'Yes. Switch tabs above for Hindi, Hinglish, Marathi, or English meaning, adjust font size if needed, and download an A4 printout below.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'शिव जी की आरती (ॐ जय शिव ओंकारा) कब और कैसे करनी चाहिए?',
+        answer:
+          'सोमवार, प्रदोष व्रत व महाशिवरात्रि पर भगवान शिव को जल व बेलपत्र अर्पित करने के बाद कपूर या घी का दीपक जलाकर ॐ जय शिव ओंकारा आरती गाएँ।',
+      },
+      {
+        question: 'ॐ जय शिव ओंकारा में "अर्द्धांगी धारा" का क्या अर्थ है?',
+        answer:
+          'अर्द्धांगी धारा अर्धनारीश्वर स्वरूप का प्रतीक है, जहाँ भगवान शिव और माता पार्वती (शक्ति) एक अखंड रूप में स्थित हैं।',
+      },
+    ],
+    mr: [
+      {
+        question: 'ॐ जय शिव ओंकारा व लवथवती विक्राळा यात काय फरक आहे?',
+        answer:
+          'ॐ जय शिव ओंकारा ही हिंदी शिव आरती आहे, तर लवथवती विक्राळा ही समर्थ रामदास स्वामी रचित पारंपरिक मराठी शंकराची आरती आहे.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Shiv Ji Ki Aarti kab karni chahiye aur PDF kaise download karein?',
+        answer:
+          'Monday, Pradosh aur Mahashivratri par puja ke baad Om Jai Shiv Omkara gaayein. Niche PDF Customizer se font size badhakar free A4 PDF download karein.',
+      },
+    ],
+  },
 };

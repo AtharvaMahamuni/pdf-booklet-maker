@@ -111,4 +111,37 @@ export const sukhkartaDukhharta: DevotionalDocument = {
         'Yes. Open the Bundle Thali PDF builder or use the PDF Customizer below to combine Ganpati, Shiv, Devi, and Mantra Pushpanjali into a single printable Marathi or bilingual booklet.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'सुखकर्ता दुःखहर्ता गणपति आरती किसने लिखी है?',
+        answer:
+          'सुखकर्ता दुःखहर्ता की रचना १७वीं शताब्दी के संत समर्थ रामदास स्वामी ने मराठी में की थी।',
+      },
+      {
+        question: 'सुखकर्ता दुःखहर्ता के बाद कौन सी आरतियाँ गाई जाती हैं?',
+        answer:
+          'पारंपरिक क्रम में गणपति आरती के बाद लवथवती विक्राळा (शिव आरती), दुर्गे दुर्घट भारी (देवी आरती) और अंत में मंत्रपुष्पांजलि बोली जाती है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'सुखकर्ता दुःखहर्ता ही आरती कोणी लिहिली आहे?',
+        answer:
+          'सुखकर्ता दुःखहर्ता ही आरती समर्थ रामदास स्वामींनी ("दास रामाचा वाट पाहे सदना") रचली असून प्रत्येक आरतीची सुरुवात या आरतीनेच होते.',
+      },
+      {
+        question: 'गणपती आरतीनंतर कोणता पारंपरिक क्रम असतो?',
+        answer:
+          'सुखकर्ता दुःखहर्ता नंतर लवथवती विक्राळा (शंकराची आरती), दुर्गे दुर्घट भारी (देवीची आरती) आणि शेवटी मंत्रपुष्पांजली व घालीन लोटांगण म्हटले जाते.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Sukhkarta Dukhharta Ganpati Aarti kisne likhi aur iske baad kya gaate hain?',
+        answer:
+          'Yeh Marathi aarti Samartha Ramdas Swami ne likhi hai. Iske baad Shiv Aarti (Lavthavti Vikrala), Devi Aarti (Durge Durghat Bhari) aur ant mein Mantra Pushpanjali gaayi jaati hai.',
+      },
+    ],
+  },
 };

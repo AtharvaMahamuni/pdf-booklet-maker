@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { GUIDES } from '../data/guides';
+import { SITE_CONFIG } from '../data/site';
+import { SITE_UI, localizedPath } from '../data/locales';
+import type { SiteLocale } from '../types/devotional';
+import { resolveCanonicalUrl, withBase } from '../lib/url';
+
+interface Props {
+  locale: SiteLocale;
+}
+
+const { locale } = Astro.props;
+const ui = SITE_UI[locale];
+const baseRoutePath = '/guides';
+const homeUrl = resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, '/'));
+const canonicalUrl = resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, baseRoutePath));
+
+const copyByLocale: Record<SiteLocale, { title: string; seoTitle: string; desc: string; lead: string }> = {
+  en: {
+    title: 'Aarti Vidhi, Puja Sequence & Variant Guides',
+    seoTitle: `Aarti Sequence & Puja Vidhi Guides | ${SITE_CONFIG.brandName}`,
+    desc: 'Step-by-step Aarti order guides: Jai Ganesh Deva vs Sukhkarta Dukhharta, Durga Mata Aarti for Navratri, and Mantra Pushpanjali closing steps.',
+    lead: 'Clear comparison tables and home Aarti order guides paired with instant printable A4 booklets.',
+  },
+  hi: {
+    title: 'आरती विधि, क्रम व पूजा मार्गदर्शन',
+    seoTitle: `आरती विधि और संपूर्ण पूजा क्रम मार्गदर्शन (हिंदी) | ${SITE_CONFIG.brandName}`,
+    desc: 'गणेश जी की आरती विधि, सुखकर्ता दुःखहर्ता बनाम जय गणेश देवा व नवरात्रि दुर्गा आरती का सही क्रम जानें।',
+    lead: 'दैनिक पूजा व पर्व के लिए सरल आरती विधि व प्रिंट-रेडी PDF पुस्तिका मार्गदर्शन।',
+  },
+  mr: {
+    title: 'आरती विधी, क्रम व परंपरा मार्गदर्शन',
+    seoTitle: `आरती क्रम आणि विधी मार्गदर्शन (मराठी) | ${SITE_CONFIG.brandName}`,
+    desc: 'सुखकर्ता दुःखहर्ता ते मंत्रपुष्पांजली संपूर्ण मराठी आरती क्रम आणि नवरात्री देवी आरती मार्गदर्शन.',
+    lead: 'घरगुती पूजा व गणेशोत्सव आरतीसाठी सोपे मार्गदर्शन आणि प्रिंट-रेडी PDF.',
+  },
+  hinglish: {
+    title: 'Aarti Vidhi, Puja Sequence & PDF Guides',
+    seoTitle: `Ganesh & Devi Aarti Vidhi Guides in Hinglish | ${SITE_CONFIG.brandName}`,
+    desc: 'Ganesh Ji Ki Aarti kaise karein, aarti ke baad kya bolein aur Navratri Durga Aarti sequence guide free PDF ke saath.',
+    lead: 'Asaan home Aarti vidhi aur puja sequence guides family PDF download ke saath.',
+  },
+};
+const c = copyByLocale[locale];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: c.title,
+    description: c.desc,
+    url: canonicalUrl,
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: GUIDES.map((g, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: g.titles[locale],
+        url: resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, `/guides/${g.slug}`)),
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: SITE_CONFIG.brandName, item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: c.title, item: canonicalUrl },
+    ],
+  },
+];
+---
+
+<BaseLayout title={c.seoTitle} description={c.desc} baseRoutePath={baseRoutePath} locale={locale} jsonLd={jsonLd}>
+  <div class="reader-container">
+    <nav class="back-bar no-print" aria-label="Breadcrumb">
+      <a href={withBase(localizedPath(locale, '/'))} class="back-pill">← {ui.navMain}</a>
+    </nav>
+
+    <header class="reader-hero-header" style="margin-bottom: 18px;">
+      <h1 style="margin: 0 0 8px; font-weight: 400; font-size: clamp(1.65rem, 3.5vw, 2.25rem);">
+        {c.title}
+      </h1>
+      <p style="margin: 0 auto; color: var(--color-body); max-width: 58ch;">{c.lead}</p>
+    </header>
+
+    <div class="pothi-list">
+      {
+        GUIDES.map((g) => (
+          <a href={withBase(localizedPath(locale, `/guides/${g.slug}`))} class="pothi-row">
+            <div>
+              <div style="font-size: 1.0625rem; font-weight: 500; color: var(--color-ink);">
+                {g.titles[locale]}
+              </div>
+              <div style="font-size: 0.875rem; color: var(--color-muted); margin-top: 3px;">
+                {g.readingMinutes} min guide · Updated {g.updatedAt}
+              </div>
+            </div>
+            <span class="pothi-row-action">Read →</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</BaseLayout>

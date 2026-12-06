@@ -9,6 +9,7 @@ import { SITE_CONFIG } from '../data/site';
 import { SITE_UI, localizedPath } from '../data/locales';
 import type { SiteLocale } from '../types/devotional';
 import { resolveCanonicalUrl, withBase } from '../lib/url';
+import { faqHeadingForLocale } from '../lib/seo';
 
 interface Props {
   locale: SiteLocale;
@@ -16,20 +17,54 @@ interface Props {
 const { locale } = Astro.props;
 const ui = SITE_UI[locale];
 const homeUrl = resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, '/'));
-const homeFaqs = [
-  {
-    q: 'Are Ganesh Ji Ki Aarti, Shiv Aarti, and Devi Aarti PDFs free to print?',
-    a: 'Yes. You can read every Aarti on screen or bundle multiple Aartis with a custom family header and download a crisp A4 PDF without ads or sign-ups.',
-  },
-  {
-    q: 'Which Aarti comes first in traditional puja: Sukhkarta Dukhharta or Jai Ganesh Deva?',
-    a: 'Marathi pujas start with Sukhkarta Dukhharta followed by Lavthavti Vikrala and Durge Durghat Bhari, while Hindi households commonly sing Jai Ganesh Deva and Om Jai Shiv Omkara before Mantra Pushpanjali.',
-  },
-  {
-    q: 'Can elders read larger Hindi and Marathi text in low light?',
-    a: 'Yes. Tap A+ in the top bar for larger text, switch to Night (Sandhya) mode for reduced glare, or enlarge the PDF font size before printing.',
-  },
-];
+const homeFaqsByLocale = {
+  en: [
+    {
+      q: 'Are Ganesh Ji Ki Aarti, Shiv Aarti, and Devi Aarti PDFs free to print?',
+      a: 'Yes. You can read every Aarti on screen or bundle multiple Aartis with a custom family header and download a crisp A4 PDF without ads or sign-ups.',
+    },
+    {
+      q: 'Which Aarti comes first in traditional puja: Sukhkarta Dukhharta or Jai Ganesh Deva?',
+      a: 'Marathi pujas start with Sukhkarta Dukhharta followed by Lavthavti Vikrala and Durge Durghat Bhari, while Hindi households commonly sing Jai Ganesh Deva and Om Jai Shiv Omkara before Mantra Pushpanjali.',
+    },
+    {
+      q: 'Can elders read larger Hindi and Marathi text in low light?',
+      a: 'Yes. Tap A+ in the top bar for larger text, switch to Night (Sandhya) mode for reduced glare, or enlarge the PDF font size before printing.',
+    },
+  ],
+  hi: [
+    {
+      q: 'क्या गणेश जी की आरती, शिव आरती और दुर्गा आरती PDF मुफ्त में डाउनलोड कर सकते हैं?',
+      a: 'हाँ। आप बिना किसी विज्ञापन या साइन-अप के सभी आरतियों को पढ़ सकते हैं या परिवार के नाम के साथ एक संपूर्ण A4 आरती पुस्तिका PDF डाउनलोड कर सकते हैं।',
+    },
+    {
+      q: 'पूजा में सबसे पहले कौन सी आरती गाई जाती है?',
+      a: 'परंपरा के अनुसार सबसे पहले श्री गणेश जी की आरती (जय गणेश देवा या सुखकर्ता दुःखहर्ता) गाई जाती है, उसके बाद शिव, देवी आरती और अंत में मंत्रपुष्पांजलि बोली जाती है।',
+    },
+  ],
+  mr: [
+    {
+      q: 'सर्व मराठी आरत्या एकाच PDF पुस्तिकेत मोफत एकत्र करता येतात का?',
+      a: 'होय. सुखकर्ता दुःखहर्ता, लवथवती विक्राळा, दुर्गे दुर्घट भारी व मंत्रपुष्पांजली एकत्र करून कुटुंबाच्या नावासह सुबक A4 PDF विनामूल्य डाउनलोड करता येते.',
+    },
+    {
+      q: 'संपूर्ण आरती क्रम कोणता असतो?',
+      a: 'प्रथम गणपती आरती (सुखकर्ता दुःखहर्ता), नंतर शंकराची आरती (लवथवती विक्राळा), देवीची आरती (दुर्गे दुर्घट भारी) आणि शेवटी मंत्रपुष्पांजली म्हटली जाते.',
+    },
+  ],
+  hinglish: [
+    {
+      q: 'Kya Ganesh Ji Ki Aarti aur poori Aarti Thali PDF free download kar sakte hain?',
+      a: 'Haan. Bina ad aur bina login ke aap ek single aarti ya poori puja thali booklet family naam ke saath free A4 PDF mein download kar sakte hain.',
+    },
+    {
+      q: 'Puja mein pehle kaunsi Aarti aur end mein kya bolte hain?',
+      a: 'Shuruat Ganpati Aarti (Jai Ganesh Deva ya Sukhkarta Dukhharta) se karein, phir Shiv/Devi Aarti gaayein aur end mein Mantra Pushpanjali bolein.',
+    },
+  ],
+};
+const homeFaqs = homeFaqsByLocale[locale];
+const faqHeading = faqHeadingForLocale(locale);
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -142,9 +177,14 @@ const jsonLd = [
   </section>
 
   <section aria-labelledby="home-faq-heading" style="max-width: 720px; margin: 28px auto 0; padding-top: 22px; border-top: 1px solid var(--color-hairline-soft);">
-    <h2 id="home-faq-heading" style="margin: 0 0 10px; font-weight: 400; font-size: 1.25rem;">
-      Common Questions
-    </h2>
+    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;">
+      <h2 id="home-faq-heading" style="margin: 0; font-weight: 400; font-size: 1.25rem;">
+        {faqHeading}
+      </h2>
+      <a href={withBase(localizedPath(locale, '/guides'))} style="font-size: 0.875rem; color: var(--color-primary-ink); font-weight: 500; text-decoration: none;">
+        Aarti Sequence Guides →
+      </a>
+    </div>
     {homeFaqs.map((item) => (
       <article style="border-bottom: 1px solid var(--color-hairline-soft); padding: 10px 0;">
         <h3 style="margin: 0 0 4px; font-weight: 600; font-size: 0.96875rem; color: var(--color-ink);">{item.q}</h3>

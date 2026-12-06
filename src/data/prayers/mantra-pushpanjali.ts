@@ -89,4 +89,27 @@ export const mantraPushpanjali: DevotionalDocument = {
         'Yes. Select it together with Ganpati, Shiv, or Devi Aarti in the PDF Customizer below to generate one complete printed ceremony booklet.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'आरती के बाद मंत्रपुष्पांजलि क्यों बोली जाती है?',
+        answer:
+          'आरती समाप्त होने पर हाथों में पुष्प और अक्षत लेकर खड़े होकर "ॐ यज्ञेन यज्ञमयजन्त..." बोलने के बाद भगवान के चरणों में पुष्प अर्पित किए जाते हैं। यह ऋग्वेद और तैत्तिरीय आरण्यक से संकलित है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'मंत्रपुष्पांजली कोणत्या वेदातून घेतली आहे आणि ती केव्हा म्हणतात?',
+        answer:
+          'मंत्रपुष्पांजलीतील पहिला मंत्र ऋग्वेदातून (१०.९०.१६) व पुढील भाग कृष्ण यजुर्वेदाच्या तैत्तिरीय आरण्यकातून असून सर्व आरत्या झाल्यावर हातात फुले धरून ती म्हटली जाते.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Mantra Pushpanjali aarti ke baad kab aur kaise boli jaati hai?',
+        answer:
+          'Sabhi aartiyan poori hone par haath mein taaze phool aur akshata lekar khade hokar "Om Yajnena Yajnamayajanta" bolein aur ant mein phool arpit karein.',
+      },
+    ],
+  },
 };

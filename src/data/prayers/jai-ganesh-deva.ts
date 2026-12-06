@@ -88,4 +88,42 @@ export const jaiGaneshDeva: DevotionalDocument = {
         'Yes. Open the PDF Customizer below to choose a larger font size, pick Hindi, Hinglish, or Dual-Language layout, and download a crisp A4 PDF sheet.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'गणेश जी की आरती कैसे और कितने बजे करनी चाहिए?',
+        answer:
+          'सुबह स्नान-पूजा के बाद और शाम को संध्या समय में मोदक या लड्डू का भोग लगाकर घी या कपूर के दीपक को दक्षिणावर्त घुमाते हुए गणेश जी की आरती करें।',
+      },
+      {
+        question: 'गणेश जी की आरती के बाद क्या बोलना चाहिए?',
+        answer:
+          'आरती के बाद हाथों में फूल लेकर मंत्रपुष्पांजलि ("ॐ यज्ञेन यज्ञमयजन्त...") बोलें, पुष्प अर्पित करें और क्षमा-प्रार्थना करें।',
+      },
+      {
+        question: 'जय गणेश देवा और सुखकर्ता दुःखहर्ता में क्या अंतर है?',
+        answer:
+          'जय गणेश जय गणेश देवा उत्तर व मध्य भारत की प्रसिद्ध हिंदी आरती है, जबकि सुखकर्ता दुःखहर्ता समर्थ रामदास स्वामी द्वारा रचित पारंपरिक मराठी आरती है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'जय गणेश देवा आणि सुखकर्ता दुःखहर्ता यात काय फरक आहे?',
+        answer:
+          'जय गणेश देवा ही हिंदीतील प्रसिद्ध गणेश आरती आहे, तर सुखकर्ता दुःखहर्ता ही समर्थ रामदास स्वामी रचित पारंपरिक मराठी गणपती आरती आहे.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Ganesh Ji Ki Aarti kaise karein aur kitne baje karni chahiye?',
+        answer:
+          'Subah puja ke baad aur shaam ko sandhya ke samay ghee diya ya kapoor jalakar Jai Ganesh Deva gaate hue aarti thali clockwise ghumayein.',
+      },
+      {
+        question: 'Ganesh Ji Ki Aarti ke baad kya bolna chahiye?',
+        answer:
+          'Aarti poori hone par haath mein phool lekar Mantra Pushpanjali bolein aur bhagwan ko phool arpit karke pranam karein.',
+      },
+    ],
+  },
 };

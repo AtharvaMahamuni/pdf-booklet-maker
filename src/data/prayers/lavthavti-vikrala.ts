@@ -88,4 +88,32 @@ export const lavthavtiVikrala: DevotionalDocument = {
         'Yes. Select it alongside Sukhkarta Dukhharta, Durge Durghat Bhari, and Mantra Pushpanjali in the PDF Customizer below to generate one clean A4 booklet.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'लवथवती विक्राळा शिव आरती किसने रची है?',
+        answer:
+          'इसकी रचना समर्थ रामदास स्वामी ने मराठी में की थी, जिसमें भगवान शिव के नीलकंठ व कर्पूरगौर स्वरूप का वर्णन है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'लवथवती विक्राळा ही शंकराची आरती कोणी लिहिली आणि ती केव्हा म्हणतात?',
+        answer:
+          'ही आरती समर्थ रामदास स्वामींनी रचली आहे. नित्य आरतीमध्ये सुखकर्ता दुःखहर्ता नंतर आणि सोमवार व महाशिवरात्रीस ती आवर्जून म्हटली जाते.',
+      },
+      {
+        question: 'आरतीत "नीळकंठ" नावाचा उल्लेख का आला आहे?',
+        answer:
+          'समुद्रमंथनातून निघालेले हळाहळ विष जगाच्या रक्षणासाठी शिवजींनी कंठात धारण केले, म्हणून ते नीळकंठ म्हणून ओळखले जातात.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Lavthavti Vikrala kisne likhi hai aur Ganeshotsav mein kab gaate hain?',
+        answer:
+          'Lavthavti Vikrala Samartha Ramdas Swami ne likhi hai aur Sukhkarta Dukhharta ke turant baad gaayi jaati hai.',
+      },
+    ],
+  },
 };
