@@ -59,7 +59,7 @@ export const durgeDurghatBhari: DevotionalDocument = {
         domain: 'mantrapdf',
         slug: 'sri-suktam-pdf',
         label: 'Pair with Sri Suktam on MantraPDF',
-        url: 'https://atharvamahamuni.github.io/pdf-generator/sri-suktam-pdf/',
+        url: 'https://mantrapdf.in/',
       },
     ],
     scienceAndMindfulnessNote: 'Evokes reassurance and emotional surrender, easing anticipatory anxiety.',

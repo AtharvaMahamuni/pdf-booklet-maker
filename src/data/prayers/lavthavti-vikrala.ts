@@ -60,7 +60,7 @@ export const lavthavtiVikrala: DevotionalDocument = {
         domain: 'mantrapdf',
         slug: 'mahamrityunjaya-mantra-pdf',
         label: 'Pair with Mahamrityunjaya Mantra on MantraPDF',
-        url: 'https://atharvamahamuni.github.io/pdf-generator/mahamrityunjaya-mantra-pdf/',
+        url: 'https://mantrapdf.in/',
       },
     ],
     scienceAndMindfulnessNote: 'Clear poetic imagery paired with steady rhythmic cadence channels attention into quiet devotion.',

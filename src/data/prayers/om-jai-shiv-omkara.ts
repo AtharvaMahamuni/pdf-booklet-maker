@@ -59,7 +59,7 @@ export const omJaiShivOmkara: DevotionalDocument = {
         domain: 'mantrapdf',
         slug: 'mahamrityunjaya-mantra-pdf',
         label: 'Pair with Mahamrityunjaya Mantra on MantraPDF',
-        url: 'https://atharvamahamuni.github.io/pdf-generator/mahamrityunjaya-mantra-pdf/',
+        url: 'https://mantrapdf.in/',
       },
     ],
     scienceAndMindfulnessNote: 'Slow, sustained singing of "Om Jai Shiv Omkara" encourages calm communal breathing.',

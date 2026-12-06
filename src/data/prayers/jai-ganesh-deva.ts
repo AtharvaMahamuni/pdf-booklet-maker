@@ -60,7 +60,7 @@ export const jaiGaneshDeva: DevotionalDocument = {
         domain: 'mantrapdf',
         slug: 'ganpati-atharvashirsha-pdf',
         label: 'Pair with Ganpati Atharvashirsha on MantraPDF',
-        url: 'https://atharvamahamuni.github.io/pdf-generator/ganpati-atharvashirsha-pdf/',
+        url: 'https://mantrapdf.in/',
       },
     ],
     scienceAndMindfulnessNote:

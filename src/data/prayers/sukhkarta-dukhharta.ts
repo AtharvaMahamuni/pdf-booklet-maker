@@ -76,13 +76,13 @@ export const sukhkartaDukhharta: DevotionalDocument = {
         domain: 'mantrapdf',
         slug: 'ganpati-atharvashirsha-pdf',
         label: 'Pair with Ganpati Atharvashirsha on MantraPDF',
-        url: 'https://atharvamahamuni.github.io/pdf-generator/ganpati-atharvashirsha-pdf/',
+        url: 'https://mantrapdf.in/',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Continue with Haripath on BhajanPDF',
-        url: 'https://atharvamahamuni.github.io/pdf-print-studio/haripath-abhang-pdf/',
+        url: 'https://bhajanpdf.in/',
       },
     ],
     scienceAndMindfulnessNote:
