@@ -42,8 +42,9 @@ const faviconHref = `${baseUrl}/favicon.svg?v=2`;
 const schemas = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
 const htmlLang = LOCALE_HTML_LANG[locale];
 const gaMeasurementId = SITE_CONFIG.gaMeasurementId;
+const analyticsTagUrl = `https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`;
 const gaInitScript = gaMeasurementId
-  ? `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaMeasurementId}');`
+  ? `(function(){var d=window,u=${JSON.stringify(analyticsTagUrl)},loaded=false;d.dataLayer=d.dataLayer||[];function gtag(){d.dataLayer.push(arguments);}d.gtag=d.gtag||gtag;gtag('js',new Date());gtag('config',${JSON.stringify(gaMeasurementId)});function load(){if(loaded)return;loaded=true;['pointerdown','keydown','touchstart','scroll'].forEach(function(e){d.removeEventListener(e,load,true);});var s=document.createElement('script');s.async=true;s.src=u;document.head.appendChild(s);}['pointerdown','keydown','touchstart','scroll'].forEach(function(e){d.addEventListener(e,load,{once:true,passive:true,capture:true});});d.addEventListener('load',function(){var schedule=d.requestIdleCallback||function(cb){return setTimeout(cb,1);};setTimeout(function(){schedule(load);},5500);},{once:true});d.addEventListener('pagehide',load,{once:true});})();`
   : '';
 ---
 
@@ -77,16 +78,7 @@ const gaInitScript = gaMeasurementId
     }
     <link rel="icon" type="image/svg+xml" href={faviconHref} />
     {
-      gaMeasurementId && (
-        <>
-          <script
-            is:inline
-            async
-            src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
-          />
-          <script is:inline set:html={gaInitScript} />
-        </>
-      )
+      gaMeasurementId && <script is:inline set:html={gaInitScript} />
     }
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={htmlLang} />
