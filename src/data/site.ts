@@ -7,6 +7,7 @@ export const SITE_CONFIG = {
     'Read Hindu Aartis in Hindi, Marathi, Hinglish, and English with Deity Variant Tabs, hands-free teleprompter mode, and instant client-side Puja sequence PDF booklets.',
   authorName: 'Atharva Mahamuni',
   authorHandle: '@athmatwt',
+  gaMeasurementId: 'G-YZQ2W7JVY2',
   siblings: {
     mantrapdf: {
       name: 'MantraPDF.in',

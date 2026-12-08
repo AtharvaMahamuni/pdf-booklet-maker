@@ -47,10 +47,11 @@ console.log(`home JS gzip: ${homeJsGzip} bytes across ${homeJs.length} file(s)`)
 if (homeJsGzip > 30 * 1024) failures.push(`Home JS ${homeJsGzip}B exceeds 30 KB gzip limit.`);
 
 const forbidden = ['facebook.net', 'hotjar.com', 'tiktok.com', 'doubleclick.net', 'googletagmanager.com'];
+const allowedAnalyticsPrefix = 'https://www.googletagmanager.com/gtag/js?id=G-YZQ2W7JVY2';
 for (const file of htmlFiles) {
-  const html = readFileSync(file, 'utf8');
+  const sanitized = readFileSync(file, 'utf8').replaceAll(allowedAnalyticsPrefix, '');
   for (const token of forbidden) {
-    if (html.includes(token)) {
+    if (sanitized.includes(token)) {
       failures.push(`${path.relative(dist, file)} contains forbidden tracker: ${token}`);
     }
   }

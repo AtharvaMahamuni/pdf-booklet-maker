@@ -41,6 +41,10 @@ const canonicalHref = `${siteOrigin}${baseUrl}${canonicalRel}`;
 const faviconHref = `${baseUrl}/favicon.svg?v=2`;
 const schemas = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
 const htmlLang = LOCALE_HTML_LANG[locale];
+const gaMeasurementId = SITE_CONFIG.gaMeasurementId;
+const gaInitScript = gaMeasurementId
+  ? `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaMeasurementId}');`
+  : '';
 ---
 
 <!doctype html>
@@ -72,6 +76,18 @@ const htmlLang = LOCALE_HTML_LANG[locale];
       )
     }
     <link rel="icon" type="image/svg+xml" href={faviconHref} />
+    {
+      gaMeasurementId && (
+        <>
+          <script
+            is:inline
+            async
+            src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
+          />
+          <script is:inline set:html={gaInitScript} />
+        </>
+      )
+    }
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={htmlLang} />
     <meta property="og:title" content={title} />
