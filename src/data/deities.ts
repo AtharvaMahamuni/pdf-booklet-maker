@@ -54,4 +54,52 @@ export const DEITIES: DeityMeta[] = [
       },
     ],
   },
+  {
+    slug: 'hanuman',
+    name: { hi: 'श्री हनुमान जी', mr: 'श्री हनुमान / मारुती', en: 'Lord Hanuman' },
+    summary:
+      'Hanuman Chalisa (40 Chaupais) and Hanuman Ji Ki Aarti (Aarti Kije Hanuman Lala Ki) formatted for Tuesday and Saturday worship.',
+    recommendedDay: 'Tuesday & Saturday',
+    guideNote:
+      'Recite Goswami Tulsidas’s Sri Hanuman Chalisa first, followed by Sankat Mochan Ashtak (on MantraPDF.in) and Aarti Kije Hanuman Lala Ki.',
+    qa: [
+      {
+        question: 'Which prayers come in a complete Hanuman puja PDF booklet?',
+        answer:
+          'Start with Ganesh Aarti or invocation, recite all 40 verses of Hanuman Chalisa, and close with Aarti Kije Hanuman Lala Ki and Mantra Pushpanjali.',
+      },
+    ],
+  },
+  {
+    slug: 'lakshmi',
+    name: { hi: 'माँ लक्ष्मी', mr: 'श्री महालक्ष्मी', en: 'Maa Lakshmi' },
+    summary:
+      'Om Jai Lakshmi Mata Aarti and Om Jai Jagdish Hare formatted for Friday Shukravar and Diwali Lakshmi-Ganesh Puja.',
+    recommendedDay: 'Friday & Diwali',
+    guideNote:
+      'During Diwali and Friday pujas, recite Ganesh Aarti first, offer Sri Suktam (on MantraPDF.in), sing Om Jai Lakshmi Mata, and close with Mantra Pushpanjali.',
+    qa: [
+      {
+        question: 'Which Aartis are essential for Diwali Lakshmi Pujan?',
+        answer:
+          'Diwali household puja traditionally includes Ganesh Ji Ki Aarti (Jai Ganesh Deva or Sukhkarta Dukhharta), Laxmi Ji Ki Aarti (Om Jai Lakshmi Mata), and Mantra Pushpanjali.',
+      },
+    ],
+  },
+  {
+    slug: 'krishna',
+    name: { hi: 'श्री कृष्ण / बांके बिहारी', mr: 'श्रीकृष्ण / विष्णू', en: 'Lord Krishna & Banke Bihari' },
+    summary:
+      'Aarti Kunj Bihari Ki and Om Jai Jagdish Hare formatted for Janmashtami, Ekadashi, and daily sandhya worship.',
+    recommendedDay: 'Wednesday & Ekadashi',
+    guideNote:
+      'Pair Vrindavan’s beloved Aarti Kunj Bihari Ki with Satyanarayan/Vishnu Aarti Om Jai Jagdish Hare and BhajanPDF’s Achyutam Keshavam for satsang evenings.',
+    qa: [
+      {
+        question: 'What is the traditional order for Janmashtami puja at home?',
+        answer:
+          'Sing Krishna bhajans (Achyutam Keshavam, Shri Krishna Govind Hare Murari), perform Aarti Kunj Bihari Ki (or Om Jai Jagdish Hare), and conclude with Mantra Pushpanjali.',
+      },
+    ],
+  },
 ];

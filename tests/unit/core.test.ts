@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { PRAYERS } from '../../src/data/prayers';
+import { resolveWatermarkTheme } from '../../src/lib/sacred-graphics';
 import { buildTypstSource, docToPdfRenderDoc } from '../../src/lib/typst-pdf';
 
 describe('AartiPDF content, SEO slugs & variant integrity', () => {
@@ -31,5 +32,11 @@ describe('AartiPDF content, SEO slugs & variant integrity', () => {
     expect(typ).toContain('Puja Booklet Contents');
     expect(typ).toContain('AartiPDF.in');
     expect(typ).toContain('#link("https://aartipdf.in/")');
+  });
+
+  it('resolves sacred motifs for Hanuman, Laxmi, and Kunj Bihari Aartis', () => {
+    expect(resolveWatermarkTheme([{ slug: 'hanuman-ji-ki-aarti-pdf' }], 'AartiPDF.in')).toBe('hanuman-minimal');
+    expect(resolveWatermarkTheme([{ slug: 'laxmi-ji-ki-aarti-pdf' }], 'AartiPDF.in')).toBe('devi-minimal');
+    expect(resolveWatermarkTheme([{ slug: 'aarti-kunj-bihari-ki-pdf' }], 'AartiPDF.in')).toBe('bhajan-minimal');
   });
 });
