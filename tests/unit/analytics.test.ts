@@ -77,4 +77,63 @@ describe('PDF download analytics helper', () => {
       },
     ]);
   });
+
+  it('distinguishes default downloads from modified downloads without leaking header text', () => {
+    const first = docToPdfRenderDoc(PRAYERS[0]);
+    const defaults = {
+      primaryLang: 'hi',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      fontSizePt: 11,
+      includeWatermark: true,
+      includeAvartanGrid: false,
+      initialSlugs: [first.slug],
+    };
+
+    const unedited = buildPdfAnalyticsPayload(
+      {
+        docs: [first],
+        primaryLang: 'hi',
+        layout: 'single',
+        theme: 'temple-manuscript',
+        fontSizePt: 11,
+        includeWatermark: true,
+        includeAvartanGrid: false,
+        customHeader: '   ',
+      },
+      'AartiPDF.in',
+      `/${first.slug}`,
+      defaults
+    );
+
+    expect(unedited.pdf_variant).toBe('default');
+    expect(unedited.is_customized).toBe(false);
+    expect(unedited.customization_flags).toBe('none');
+    expect(unedited.has_custom_header).toBe(false);
+    expect(unedited.include_watermark).toBe(true);
+
+    const edited = buildPdfAnalyticsPayload(
+      {
+        docs: [first],
+        primaryLang: 'mr',
+        layout: 'single',
+        theme: 'temple-manuscript',
+        fontSizePt: 14,
+        includeWatermark: false,
+        includeAvartanGrid: false,
+        customHeader: 'Deshmukh Family Puja',
+      },
+      'AartiPDF.in',
+      `/${first.slug}`,
+      defaults
+    );
+
+    expect(edited.pdf_variant).toBe('modified');
+    expect(edited.is_customized).toBe(true);
+    expect(edited.changed_default_lang).toBe(true);
+    expect(edited.has_custom_header).toBe(true);
+    expect(edited.include_watermark).toBe(false);
+    expect(edited.customization_flags).toBe('language,font,no_art,header');
+    expect(JSON.stringify(edited)).not.toContain('Deshmukh Family Puja');
+  });
 });
