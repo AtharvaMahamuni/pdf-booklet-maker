@@ -1,7 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { PRAYERS } from '../../src/data/prayers';
 import { resolveWatermarkTheme } from '../../src/lib/sacred-graphics';
-import { buildTypstSource, docToPdfRenderDoc } from '../../src/lib/typst-pdf';
+import {
+  buildTypstSource,
+  docToPdfRenderDoc,
+  serializePdfOptionsCacheKey,
+} from '../../src/lib/typst-pdf';
 
 describe('AartiPDF content, SEO slugs & variant integrity', () => {
   it('all Aartis use -pdf SEO slugs, 4-language verses, and valid variant slugs', () => {
@@ -38,5 +42,41 @@ describe('AartiPDF content, SEO slugs & variant integrity', () => {
     expect(resolveWatermarkTheme([{ slug: 'hanuman-ji-ki-aarti-pdf' }], 'AartiPDF.in')).toBe('hanuman-minimal');
     expect(resolveWatermarkTheme([{ slug: 'laxmi-ji-ki-aarti-pdf' }], 'AartiPDF.in')).toBe('devi-minimal');
     expect(resolveWatermarkTheme([{ slug: 'aarti-kunj-bihari-ki-pdf' }], 'AartiPDF.in')).toBe('bhajan-minimal');
+  });
+
+  it('keeps site footer link and prayer colophon distinct and renders composer in English', () => {
+    const first = docToPdfRenderDoc(PRAYERS[0]);
+    const pageUrl = `https://aartipdf.in/${first.slug}`;
+    const enSource = buildTypstSource({
+      docs: [first],
+      primaryLang: 'en',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      siteBrand: 'AartiPDF.in',
+      siteUrl: pageUrl,
+    });
+
+    expect(enSource).toContain('#link("https://aartipdf.in/")');
+    expect(enSource).toContain(`#link("${pageUrl}")`);
+    expect(enSource.match(/#link\(/g)?.length).toBe(2);
+    expect(enSource).toContain('Tradition / Composer: Samartha Ramdas Swami');
+
+    const k1 = serializePdfOptionsCacheKey({
+      docs: [first],
+      primaryLang: 'hi',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      fontSizePt: 11,
+      siteUrl: pageUrl,
+    });
+    const k2 = serializePdfOptionsCacheKey({
+      docs: [first],
+      primaryLang: 'hi',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      fontSizePt: 14,
+      siteUrl: pageUrl,
+    });
+    expect(k1).not.toBe(k2);
   });
 });
