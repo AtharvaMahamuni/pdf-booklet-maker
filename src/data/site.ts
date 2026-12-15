@@ -11,12 +11,12 @@ export const SITE_CONFIG = {
   siblings: {
     mantrapdf: {
       name: 'MantraPDF.in',
-      url: 'https://mantrapdf.in',
+      url: 'https://mantrapdf.in/',
       tagline: 'Vedic Mantras, Stotras & 11x/21x Avartan Counter',
     },
     bhajanpdf: {
       name: 'BhajanPDF.in',
-      url: 'https://bhajanpdf.in',
+      url: 'https://bhajanpdf.in/',
       tagline: 'Sant Vani Abhangs, Bhajans & Satsang Songbooks',
     },
   },
