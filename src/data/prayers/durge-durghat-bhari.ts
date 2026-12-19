@@ -54,17 +54,33 @@ export const durgeDurghatBhari: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Sung during Navratri, Fridays, and as the third standard prayer in Marathi Aarti sequences.',
+    whenToReciteByLocale: {
+      hi: 'नवरात्रि, शुक्रवार और पारंपरिक मराठी आरती क्रम में तृतीय आरती के रूप में गाई जाती है।',
+      mr: 'नवरात्री, शुक्रवार आणि पारंपरिक मराठी आरती क्रमात तिसऱ्या क्रमांकावर म्हटली जाते.',
+    },
     traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
         slug: 'sri-suktam-pdf',
         label: 'Pair with Sri Suktam on MantraPDF',
+        labelByLocale: {
+          hi: 'MantraPDF पर श्री सूक्तम जोड़ें',
+          mr: 'MantraPDF वर श्री सूक्त जोडा',
+        },
         url: 'https://mantrapdf.in/',
       },
     ],
     scienceAndMindfulnessNote: 'Evokes reassurance and emotional surrender, easing anticipatory anxiety.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'माँ भगवती के प्रति सहज समर्पण का भाव मन की चिंता और भय को शांत कर संबल प्रदान करता है।',
+      mr: 'जगदंबेच्या चरणी भावपूर्ण समर्पणाने मनातील भीती व चिंता दूर होऊन धीर मिळतो.',
+    },
     sourceNote: 'Composed by Sant Narahari.',
+    sourceNoteByLocale: {
+      hi: 'रचयिता: संत नरहरि।',
+      mr: 'रचयिता: संत नरहरी.',
+    },
   },
   qa: [
     {

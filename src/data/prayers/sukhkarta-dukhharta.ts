@@ -70,24 +70,44 @@ export const sukhkartaDukhharta: DevotionalDocument = {
   ritualContext: {
     whenToRecite:
       'Always sung first at the start of any Marathi or household Aarti sequence, before Shiv, Devi, or Vitthal Aartis and before Mantra Pushpanjali.',
+    whenToReciteByLocale: {
+      hi: 'पारंपरिक मराठी एवं गृहस्थ आरती क्रम में शिव, देवी या विठ्ठल आरती से पूर्व सर्वप्रथम गाई जाती है।',
+      mr: 'प्रत्येक मराठी आरती क्रमाच्या सुरुवातीला शंकर, देवी व विठ्ठल आरतीपूर्वी सर्वप्रथम गायली जाते.',
+    },
     traditionalSequenceNextSlug: 'lavthavti-vikrala-shiv-aarti-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
         slug: 'ganpati-atharvashirsha-pdf',
         label: 'Pair with Ganpati Atharvashirsha on MantraPDF',
+        labelByLocale: {
+          hi: 'गणपति अथर्वशीर्ष (MantraPDF) जोड़ें',
+          mr: 'गणपती अथर्वशीर्ष (MantraPDF) जोडा',
+        },
         url: 'https://mantrapdf.in/',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Continue with Haripath on BhajanPDF',
+        labelByLocale: {
+          hi: 'BhajanPDF पर हरिपाठ पढ़ें',
+          mr: 'BhajanPDF वर हरिपाठ वाचा',
+        },
         url: 'https://bhajanpdf.in/',
       },
     ],
     scienceAndMindfulnessNote:
       'Sung aloud in chorus with steady clap rhythm (taal), group Aarti builds warmth and shared calm across generations.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'ताली की सधी ताल के साथ समवेत आरती गायन पूरे परिवार में उत्साह, सौहार्द और शांत एकाग्रता लाता है।',
+      mr: 'टाळ्यांच्या ठेक्यावर समूहाने आरती म्हटल्याने कुटुंबात आनंद, एकोपा व प्रसन्नता निर्माण होते.',
+    },
     sourceNote: 'Composed by Samartha Ramdas Swami (17th-century Maharashtra tradition).',
+    sourceNoteByLocale: {
+      hi: 'समर्थ रामदास स्वामी रचित (१७वीं शताब्दी महाराष्ट्र परंपरा)।',
+      mr: 'समर्थ रामदास स्वामी रचित (१७वे शतक, महाराष्ट्र परंपरा).',
+    },
   },
   qa: [
     {

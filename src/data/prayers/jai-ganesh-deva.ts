@@ -54,17 +54,29 @@ export const jaiGaneshDeva: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Sung at the opening of daily Hindi household pujas and Ganesh Chaturthi gatherings.',
+    whenToReciteByLocale: {
+      hi: 'दैनिक घरेलू पूजा व गणेश चतुर्थी समारोह के प्रारंभ में गाई जाती है।',
+      mr: 'दैनंदिन पूजा आणि गणेश चतुर्थी उत्सवाच्या सुरुवातीस गायली जाते.',
+    },
     traditionalSequenceNextSlug: 'shiv-ji-ki-aarti-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
         slug: 'ganpati-atharvashirsha-pdf',
         label: 'Pair with Ganpati Atharvashirsha on MantraPDF',
+        labelByLocale: {
+          hi: 'गणपति अथर्वशीर्ष (MantraPDF) जोड़ें',
+          mr: 'गणपती अथर्वशीर्ष (MantraPDF) जोडा',
+        },
         url: 'https://mantrapdf.in/',
       },
     ],
     scienceAndMindfulnessNote:
       'Repetitive chorus lines make group participation effortless for children and elders alike.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'सरल व मधुर ध्रुवपद बच्चों से लेकर बुजुर्गों तक पूरे परिवार को एक साथ आरती गाने से जोड़ता है।',
+      mr: 'सोप्या ध्रुवपदामुळे घरातील लहानांपासून मोठ्यांपर्यंत सर्वांना सहज एकत्र आरती म्हणता येते.',
+    },
   },
   qa: [
     {

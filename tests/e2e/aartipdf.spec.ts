@@ -2,10 +2,12 @@ import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 test.describe('AartiPDF.in Multilingual, Variant Tabs & Mobile E2E', () => {
-  test('homepage and /hinglish/ganesh-ji-ki-aarti-pdf pass axe-core & hreflang', async ({ page }) => {
+  test('homepage and /hinglish/ganesh-ji-ki-aarti-pdf pass axe-core & noindex policy', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('h1')).toBeVisible();
-    await expect(page.locator('link[rel="alternate"][hreflang="hi-Latn"]')).toBeAttached();
+    await expect(page.locator('link[rel="alternate"][hreflang="hi"]')).toBeAttached();
+    await expect(page.locator('link[rel="alternate"][hreflang="mr"]')).toBeAttached();
+    await expect(page.locator('link[rel="alternate"][hreflang="hi-Latn"]')).toHaveCount(0);
     const resHome = await new AxeBuilder({ page: page as never }).analyze();
     expect(resHome.violations).toEqual([]);
 
@@ -17,6 +19,8 @@ test.describe('AartiPDF.in Multilingual, Variant Tabs & Mobile E2E', () => {
       'href',
       /\/hinglish\/ganesh-ji-ki-aarti-pdf\/$/
     );
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
+    await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
   });
 
   test('default prayer preview & download run cleanly with 0 WASM requests, and custom edit shows progress', async ({ page }) => {

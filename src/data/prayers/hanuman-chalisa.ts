@@ -87,23 +87,43 @@ export const hanumanChalisa: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Daily morning or evening, and especially 1, 7, 11, or 108 times on Tuesdays, Saturdays, and Hanuman Jayanti.',
+    whenToReciteByLocale: {
+      hi: 'नित्य प्रातः या सायं, तथा विशेष रूप से मंगलवार, शनिवार और हनुमान जयंती पर १, ७, ११ या १०८ बार पाठ किया जाता है।',
+      mr: 'दररोज सकाळी किंवा संध्याकाळी, आणि मंगळवार, शनिवार व हनुमान जयंतीस १, ७, ११ किंवा १०८ वेळा पठण केले जाते.',
+    },
     traditionalSequenceNextSlug: 'hanuman-ji-ki-aarti-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'hanuman-ji-ki-aarti-pdf',
         label: 'Close with Hanuman Ji Ki Aarti',
+        labelByLocale: {
+          hi: 'हनुमान जी की आरती से समापन करें',
+          mr: 'हनुमान आरती (आरती कीजै हनुमान लला की) जोडा',
+        },
         url: 'https://aartipdf.in/hanuman-ji-ki-aarti-pdf',
       },
       {
         domain: 'mantrapdf',
         slug: 'sankat-mochan-hanuman-ashtak-pdf',
         label: 'Pair with Sankat Mochan Hanuman Ashtak on MantraPDF',
+        labelByLocale: {
+          hi: 'संकटमोचन हनुमानाष्टक (MantraPDF) जोड़ें',
+          mr: 'संकटमोचन हनुमानाष्टक (MantraPDF) जोडा',
+        },
         url: 'https://mantrapdf.in/sankat-mochan-hanuman-ashtak-pdf',
       },
     ],
     scienceAndMindfulnessNote: 'Rhythmic 40-couplet Awadhi recitation builds breath control, memory focus, and emotional steadiness.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: '४० अवधी चौपाइयों का लयबद्ध पाठ श्वास नियंत्रण, स्मरण-शक्ति और मानसिक स्थिरता बढ़ाता है।',
+      mr: '४० चौपायांच्या लयबद्ध पठणामुळे श्वासाचा वेग नियमित राहतो आणि स्मरणशक्ती व धैर्य वाढते.',
+    },
     sourceNote: 'Goswami Tulsidas (16th-century Awadhi devotional classic).',
+    sourceNoteByLocale: {
+      hi: 'गोस्वामी तुलसीदास रचित (अवधी भक्ति काव्य)।',
+      mr: 'गोस्वामी तुलसीदास रचित (१६वे शतक, अवधी काव्य).',
+    },
   },
   qa: [
     {

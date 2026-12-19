@@ -57,23 +57,43 @@ export const jaiAmbeGauri: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Sung every evening during Navratri, Tuesdays, and Fridays for Maa Durga worship.',
+    whenToReciteByLocale: {
+      hi: 'नवरात्रि की संध्या आरती, मंगलवार तथा शुक्रवार माँ दुर्गा पूजन में गाई जाती है।',
+      mr: 'नवरात्रीतील संध्याकाळच्या पूजेत, मंगळवार व शुक्रवारी श्री दुर्गा देवीसमोर गायली जाते.',
+    },
     traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'laxmi-ji-ki-aarti-pdf',
         label: 'Include Laxmi Ji Ki Aarti for Diwali & Friday Kits',
+        labelByLocale: {
+          hi: 'लक्ष्मी जी की आरती जोड़ें',
+          mr: 'शुक्रवार व दिवाळीसाठी लक्ष्मी आरती जोडा',
+        },
         url: 'https://aartipdf.in/laxmi-ji-ki-aarti-pdf',
       },
       {
         domain: 'mantrapdf',
         slug: 'sri-suktam-pdf',
         label: 'Pair with Rigvedic Sri Suktam on MantraPDF',
+        labelByLocale: {
+          hi: 'MantraPDF पर श्री सूक्तम जोड़ें',
+          mr: 'MantraPDF वर श्री सूक्त जोडा',
+        },
         url: 'https://mantrapdf.in/sri-suktam-pdf',
       },
     ],
     scienceAndMindfulnessNote: 'Invocation of fearless Shakti transforms overwhelm during Navratri fasting into focused gratitude.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'नवरात्रि उपवास के दौरान माँ अंबे के दिव्य स्वरूप का गायन मन को शांत, कृतज्ञ और केंद्रित रखता है।',
+      mr: 'नवरात्रीतील उपवासादरम्यान आद्यशक्तीच्या स्तवनाने मन शांत व एकाग्र राहते.',
+    },
     sourceNote: 'Traditional Hindi Navratri Devi Aarti Sangrah.',
+    sourceNoteByLocale: {
+      hi: 'पारंपरिक हिंदी नवरात्रि देवी आरती संग्रह।',
+      mr: 'पारंपरिक हिंदी नवरात्री देवी आरती संग्रह.',
+    },
   },
   qa: [
     {

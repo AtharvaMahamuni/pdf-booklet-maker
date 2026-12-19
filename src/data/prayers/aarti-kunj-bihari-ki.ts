@@ -56,23 +56,43 @@ export const aartiKunjBihariKi: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Sung during daily evening sandhya aarti, Wednesdays, Ekadashi satsangs, and Krishna Janmashtami.',
+    whenToReciteByLocale: {
+      hi: 'दैनिक संध्या आरती, बुधवार, एकादशी सत्संग और श्रीकृष्ण जन्माष्टमी के अवसर पर गाई जाती है।',
+      mr: 'रोजची सायंकाळची आरती, बुधवार, एकादशी सत्संग व श्रीकृष्ण जन्माष्टमीला गायली जाते.',
+    },
     traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
     pujaKitPairings: [
       {
         domain: 'bhajanpdf',
         slug: 'achyutam-keshavam-bhajan-pdf',
         label: 'Sing Achyutam Keshavam before Krishna Aarti on BhajanPDF',
+        labelByLocale: {
+          hi: 'BhajanPDF पर अच्युतम केशवम भजन जोड़ें',
+          mr: 'BhajanPDF वर अच्युतम केशवम भजन जोडा',
+        },
         url: 'https://bhajanpdf.in/achyutam-keshavam-bhajan-pdf',
       },
       {
         domain: 'bhajanpdf',
         slug: 'shri-krishna-govind-hare-murari-pdf',
         label: 'Pair with Shri Krishna Govind Hare Murari on BhajanPDF',
+        labelByLocale: {
+          hi: 'श्री कृष्ण गोविंद हरे मुरारी (BhajanPDF) जोड़ें',
+          mr: 'श्रीकृष्ण गोविंद हरे मुरारी (BhajanPDF) जोडा',
+        },
         url: 'https://bhajanpdf.in/shri-krishna-govind-hare-murari-pdf',
       },
     ],
     scienceAndMindfulnessNote: 'Visualizing the calm Yamuna banks and soft flute imagery quiets evening mental chatter before rest.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'वृंदावन के शांत यमुना तट व मधुर मुरली का स्मरण दिनभर की थकान और मानसिक चंचलता को शांत करता है।',
+      mr: 'वृंदावनातील शांत यमुना तीर व बासरीच्या स्मरणाने संध्याकाळी मन प्रसन्न आणि शांत होते.',
+    },
     sourceNote: 'Traditional Banke Bihari / Braj Aarti text.',
+    sourceNoteByLocale: {
+      hi: 'पारंपरिक बांके बिहारी व ब्रज आरती संग्रह।',
+      mr: 'पारंपरिक बांके बिहारी / ब्रज आरती पाठ.',
+    },
   },
   qa: [
     {

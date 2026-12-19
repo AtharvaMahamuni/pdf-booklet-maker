@@ -51,21 +51,37 @@ export const mantraPushpanjali: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Always chanted standing while holding flowers/akshata at the conclusion of Aarti, before offering the flowers at the altar.',
+    whenToReciteByLocale: {
+      hi: 'आरती के समापन पर हाथों में पुष्प व अक्षत लेकर खड़े होकर मंत्रपुष्पांजलि बोली जाती है और अंत में पुष्प अर्पित किए जाते हैं।',
+      mr: 'आरतीच्या शेवटी हातात फुले व अक्षता घेऊन उभे राहून मंत्रपुष्पांजली म्हटली जाते आणि देवाच्या चरणी फुले अर्पण केली जातात.',
+    },
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
         slug: 'ganpati-atharvashirsha-pdf',
         label: 'Begin Puja with Ganpati Atharvashirsha on MantraPDF',
+        labelByLocale: {
+          hi: 'गणपति अथर्वशीर्ष (MantraPDF) से पूजा आरंभ करें',
+          mr: 'गणपती अथर्वशीर्ष (MantraPDF) जोडा',
+        },
         url: 'https://mantrapdf.in/',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Continue with Haripath on BhajanPDF',
+        labelByLocale: {
+          hi: 'BhajanPDF पर हरिपाठ पढ़ें',
+          mr: 'BhajanPDF वर हरिपाठ वाचा',
+        },
         url: 'https://bhajanpdf.in/',
       },
     ],
     scienceAndMindfulnessNote: 'Concludes the energetic clapping and singing of Aarti with grounded stillness and gratitude.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'ताली और सस्वर आरती के उत्साह के बाद मंत्रपुष्पांजलि मन को शांत स्थिरता व कृतज्ञता के साथ विराम देती है।',
+      mr: 'आरतीच्या गजरानंतर मंत्रपुष्पांजली म्हणताना मनाला शांत स्थिरता व कृतज्ञतेचा अनुभव मिळतो.',
+    },
   },
   qa: [
     {

@@ -1,6 +1,6 @@
 ---
 import type { DevotionalDocument, LanguageCode, SiteLocale } from '../types/devotional';
-import { LOCALE_READER_DEFAULT, SITE_UI, localizedPath } from '../data/locales';
+import { LOCALE_READER_DEFAULT, SHARED_UI_LABELS, SITE_UI, localizedPath } from '../data/locales';
 import { getPrayerBySlug } from '../data/prayers';
 import { withBase } from '../lib/url';
 
@@ -11,6 +11,8 @@ interface Props {
 
 const { doc, locale = 'en' } = Astro.props;
 const ui = SITE_UI[locale];
+const sharedUi = SHARED_UI_LABELS[locale];
+const whenToReciteText = doc.ritualContext.whenToReciteByLocale?.[locale] || doc.ritualContext.whenToRecite;
 const defaultLang: LanguageCode =
   locale === 'en'
     ? (doc.originLanguage === 'mr' ? 'mr' : 'hi')
@@ -34,7 +36,7 @@ const siblingVariants = (doc.variantSlugs || [])
         <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
           {siblingVariants.map((variant) => (
             <a href={withBase(localizedPath(locale, `/${variant.slug}`))} class="back-pill" style="color: var(--color-primary-ink);">
-              Switch: {variant.titles.hinglish} →
+              {sharedUi.switchPrefix} {locale === 'mr' ? variant.titles.mr : locale === 'hi' ? variant.titles.hi : variant.titles.hinglish} →
             </a>
           ))}
         </div>
@@ -50,10 +52,12 @@ const siblingVariants = (doc.variantSlugs || [])
       <span data-title-lang="en" lang="en" hidden={defaultLang !== 'en'} style="font-family: var(--font-sans); font-weight: 400; letter-spacing: -0.02em;">{doc.titles.en}</span>
     </h1>
     <p style="margin: 0 0 8px; font-size: 0.9375rem; color: var(--color-muted);">
-      {doc.titles.en}{doc.composer ? ` · ${doc.composer}` : ''} · {doc.recitationMinutes} min read
+      {locale === 'hi' || locale === 'mr'
+        ? `${doc.recitationMinutes} ${sharedUi.minutesUnit}`
+        : `${doc.titles.en}${doc.composer ? ` · ${doc.composer}` : ''} · ${doc.recitationMinutes} ${sharedUi.minutesUnit}`}
     </p>
     <p style="margin: 0 auto; max-width: 58ch; font-size: 0.9375rem; color: var(--color-body); line-height: 1.6;">
-      {doc.ritualContext.whenToRecite}
+      {whenToReciteText}
     </p>
   </header>
 

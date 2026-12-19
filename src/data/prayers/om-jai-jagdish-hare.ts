@@ -56,23 +56,43 @@ export const omJaiJagdishHare: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Universal evening Aarti sung after Satyanarayan Katha, Thursdays, Ekadashi fasts, and daily family worship.',
+    whenToReciteByLocale: {
+      hi: 'सत्यनारायण कथा, गुरुवार, एकादशी व्रत और दैनिक संध्या पूजा के बाद सपरिवार गाई जाने वाली सर्वप्रिय आरती।',
+      mr: 'सत्यनारायण कथा, गुरुवार, एकादशी तसेच रोजच्या सायंकाळच्या पूजेत म्हटली जाणारी सर्वमान्य आरती.',
+    },
     traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
     pujaKitPairings: [
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Pair with Sant Dnyaneshwar Haripath on BhajanPDF',
+        labelByLocale: {
+          hi: 'संत ज्ञानेश्वर हरिपाठ (BhajanPDF) जोड़ें',
+          mr: 'संत ज्ञानेश्वर हरिपाठ (BhajanPDF) जोडा',
+        },
         url: 'https://bhajanpdf.in/haripath-abhang-pdf',
       },
       {
         domain: 'mantrapdf',
         slug: 'gayatri-mantra-pdf',
         label: 'Pair with Gayatri Mantra on MantraPDF',
+        labelByLocale: {
+          hi: 'गायत्री मंत्र (MantraPDF) जोड़ें',
+          mr: 'गायत्री मंत्र (MantraPDF) जोडा',
+        },
         url: 'https://mantrapdf.in/gayatri-mantra-pdf',
       },
     ],
     scienceAndMindfulnessNote: 'Universal language praising compassion ("karuna ke sagar") allows all generations in a household to sing together.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'करुणा व शरणागति के सरल शब्द घर की सभी पीढ़ियों को सहजता से सामूहिक भक्ति में जोड़ते हैं।',
+      mr: 'करुणा आणि श्रद्धेचे सोपे शब्द कुटुंबातील सर्व पिढ्यांना एकत्र आरती गायनाशी जोडतात.',
+    },
     sourceNote: 'Composed in 1870 by Pandit Shardha Ram Phillauri.',
+    sourceNoteByLocale: {
+      hi: 'सन् १८७० में पंडित श्रद्धाराम फिल्लौरी द्वारा रचित।',
+      mr: '१८७० मध्ये पंडित श्रद्धाराम फिल्लौरी यांनी रचलेली आरती.',
+    },
   },
   qa: [
     {

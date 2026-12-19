@@ -54,17 +54,33 @@ export const lavthavtiVikrala: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Traditionally sung immediately after Ganpati Aarti during Monday Shiva puja, Mahashivratri, and daily Ganeshotsav Aarti sequences.',
+    whenToReciteByLocale: {
+      hi: 'सोमवार शिव पूजन, महाशिवरात्रि व दैनिक गणेशोत्सव आरती क्रम में गणपति आरती के तुरंत बाद गाई जाती है।',
+      mr: 'सोमवारची शिवपूजा, महाशिवरात्री आणि रोजच्या गणेशोत्सव आरतीत गणपती आरतीनंतर लगेच म्हटली जाते.',
+    },
     traditionalSequenceNextSlug: 'durga-mata-ki-aarti-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
         slug: 'mahamrityunjaya-mantra-pdf',
         label: 'Pair with Mahamrityunjaya Mantra on MantraPDF',
+        labelByLocale: {
+          hi: 'महामृत्युंजय मंत्र (MantraPDF) जोड़ें',
+          mr: 'महामृत्युंजय मंत्र (MantraPDF) जोडा',
+        },
         url: 'https://mantrapdf.in/',
       },
     ],
     scienceAndMindfulnessNote: 'Clear poetic imagery paired with steady rhythmic cadence channels attention into quiet devotion.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'सजीव काव्य बिंब और लयबद्ध ताल मन को भटकाव से निकालकर शांत शिव भक्ति में केंद्रित करती है।',
+      mr: 'सुस्पष्ट काव्यप्रतिमा आणि लयबद्ध चालीमुळे मन एकाग्र होऊन शांत शिवभक्तीत रमते.',
+    },
     sourceNote: 'Composed by Samartha Ramdas Swami.',
+    sourceNoteByLocale: {
+      hi: 'रचयिता: समर्थ रामदास स्वामी।',
+      mr: 'रचयिता: समर्थ रामदास स्वामी.',
+    },
   },
   qa: [
     {

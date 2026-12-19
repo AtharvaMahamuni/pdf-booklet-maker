@@ -53,16 +53,28 @@ export const omJaiShivOmkara: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Sung on Mondays, Pradosh evenings, and Mahashivratri.',
+    whenToReciteByLocale: {
+      hi: 'सोमवार, प्रदोष संध्या व महाशिवरात्रि के अवसर पर गाई जाती है।',
+      mr: 'सोमवार, प्रदोष आणि महाशिवरात्रीच्या दिवशी गायली जाते.',
+    },
     traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
     pujaKitPairings: [
       {
         domain: 'mantrapdf',
         slug: 'mahamrityunjaya-mantra-pdf',
         label: 'Pair with Mahamrityunjaya Mantra on MantraPDF',
+        labelByLocale: {
+          hi: 'महामृत्युंजय मंत्र (MantraPDF) जोड़ें',
+          mr: 'महामृत्युंजय मंत्र (MantraPDF) जोडा',
+        },
         url: 'https://mantrapdf.in/',
       },
     ],
     scienceAndMindfulnessNote: 'Slow, sustained singing of "Om Jai Shiv Omkara" encourages calm communal breathing.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: '"ॐ जय शिव ओंकारा" का धीमा सामूहिक गायन श्वास को संयत करता है और शांत भक्ति-वातावरण रचता है।',
+      mr: '"ॐ जय शिव ओंकारा" च्या संथ सामूहिक गायनामुळे श्वसन शांत राहते व भक्तिभाव वाढतो.',
+    },
   },
   qa: [
     {
