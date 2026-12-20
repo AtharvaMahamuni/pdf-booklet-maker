@@ -21,6 +21,12 @@ test.describe('AartiPDF.in Multilingual, Variant Tabs & Mobile E2E', () => {
     );
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
     await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
+
+    for (const noindexRoute of ['/about/', '/privacy/', '/guides/', '/booklet-builder/', '/deity/ganesh/', '/festival/ganeshotsav/']) {
+      await page.goto(noindexRoute);
+      await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
+      await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
+    }
   });
 
   test('default prayer preview & download run cleanly with 0 WASM requests, and custom edit shows progress', async ({ page }) => {
