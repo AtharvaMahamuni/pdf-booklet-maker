@@ -10,7 +10,6 @@ export const durgeDurghatBhari: DevotionalDocument = {
   deitySlugs: ['devi'],
   festivalSlugs: ['navratri', 'ganeshotsav'],
   dayOfWeek: ['tuesday', 'friday'],
-  variantSlugs: ['jai-ambe-gauri-aarti-pdf'],
   composer: 'Sant Narahari',
   recitationMinutes: 2,
   titles: {
