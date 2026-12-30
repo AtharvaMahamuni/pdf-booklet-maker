@@ -36,12 +36,6 @@ const copyByLocale: Record<SiteLocale, { title: string; seoTitle: string; desc: 
     desc: 'सुखकर्ता दुःखहर्ता ते मंत्रपुष्पांजली संपूर्ण मराठी आरती क्रम आणि नवरात्री देवी आरती मार्गदर्शन.',
     lead: 'घरगुती पूजा व गणेशोत्सव आरतीसाठी सोपे मार्गदर्शन आणि प्रिंट-रेडी PDF.',
   },
-  hinglish: {
-    title: 'Aarti Vidhi, Puja Sequence & PDF Guides',
-    seoTitle: `Ganesh & Devi Aarti Vidhi Guides in Hinglish | ${SITE_CONFIG.brandName}`,
-    desc: 'Ganesh Ji Ki Aarti kaise karein, aarti ke baad kya bolein aur Navratri Durga Aarti sequence guide free PDF ke saath.',
-    lead: 'Asaan home Aarti vidhi aur puja sequence guides family PDF download ke saath.',
-  },
 };
 const c = copyByLocale[locale];
 const jsonLd = [
@@ -72,7 +66,7 @@ const jsonLd = [
 ];
 ---
 
-<BaseLayout title={c.seoTitle} description={c.desc} baseRoutePath={baseRoutePath} locale={locale} jsonLd={jsonLd} noIndex={true}>
+<BaseLayout title={c.seoTitle} description={c.desc} baseRoutePath={baseRoutePath} locale={locale} jsonLd={jsonLd} noIndex={true} noAlternates={true}>
   <div class="reader-container">
     <nav class="back-bar no-print" aria-label="Breadcrumb">
       <a href={withBase(localizedPath(locale, '/'))} class="back-pill">← {ui.navMain}</a>

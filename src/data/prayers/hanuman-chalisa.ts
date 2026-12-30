@@ -92,28 +92,6 @@ export const hanumanChalisa: DevotionalDocument = {
       mr: 'दररोज सकाळी किंवा संध्याकाळी, आणि मंगळवार, शनिवार व हनुमान जयंतीस १, ७, ११ किंवा १०८ वेळा पठण केले जाते.',
     },
     traditionalSequenceNextSlug: 'hanuman-ji-ki-aarti-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'hanuman-ji-ki-aarti-pdf',
-        label: 'Close with Hanuman Ji Ki Aarti',
-        labelByLocale: {
-          hi: 'हनुमान जी की आरती से समापन करें',
-          mr: 'हनुमान आरती (आरती कीजै हनुमान लला की) जोडा',
-        },
-        url: 'https://aartipdf.in/hanuman-ji-ki-aarti-pdf',
-      },
-      {
-        domain: 'mantrapdf',
-        slug: 'sankat-mochan-hanuman-ashtak-pdf',
-        label: 'Pair with Sankat Mochan Hanuman Ashtak on MantraPDF',
-        labelByLocale: {
-          hi: 'संकटमोचन हनुमानाष्टक (MantraPDF) जोड़ें',
-          mr: 'संकटमोचन हनुमानाष्टक (MantraPDF) जोडा',
-        },
-        url: 'https://mantrapdf.in/sankat-mochan-hanuman-ashtak-pdf',
-      },
-    ],
     scienceAndMindfulnessNote: 'Rhythmic 40-couplet Awadhi recitation builds breath control, memory focus, and emotional steadiness.',
     scienceAndMindfulnessNoteByLocale: {
       hi: '४० अवधी चौपाइयों का लयबद्ध पाठ श्वास नियंत्रण, स्मरण-शक्ति और मानसिक स्थिरता बढ़ाता है।',

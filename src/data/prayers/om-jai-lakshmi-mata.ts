@@ -61,28 +61,6 @@ export const omJaiLakshmiMata: DevotionalDocument = {
       mr: 'शुक्रवार, कोजागिरी पौर्णिमा व दिवाळी लक्ष्मीपूजनात गणपती आरती आणि श्री सूक्तानंतर गायली जाते.',
     },
     traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'mantrapdf',
-        slug: 'sri-suktam-pdf',
-        label: 'Pair with Rigvedic Sri Suktam on MantraPDF',
-        labelByLocale: {
-          hi: 'ऋग्वैदिक श्री सूक्तम (MantraPDF) जोड़ें',
-          mr: 'ऋग्वैदिक श्री सूक्त (MantraPDF) जोडा',
-        },
-        url: 'https://mantrapdf.in/sri-suktam-pdf',
-      },
-      {
-        domain: 'mantrapdf',
-        slug: 'mahalakshmi-ashtakam-pdf',
-        label: 'Pair with Mahalakshmi Ashtakam on MantraPDF',
-        labelByLocale: {
-          hi: 'महालक्ष्मी अष्टकम् (MantraPDF) जोड़ें',
-          mr: 'महालक्ष्मी अष्टकम् (MantraPDF) जोडा',
-        },
-        url: 'https://mantrapdf.in/mahalakshmi-ashtakam-pdf',
-      },
-    ],
     scienceAndMindfulnessNote: 'Expressing gratitude for daily food, shelter, and virtuous harmony ("tum bin yagya na hote") cultivates contentment.',
     scienceAndMindfulnessNoteByLocale: {
       hi: 'अन्न, आश्रय और सद्गुणों के लिए माँ लक्ष्मी के प्रति आभार प्रकट करने से मन में संतोष और शांति आती है।',

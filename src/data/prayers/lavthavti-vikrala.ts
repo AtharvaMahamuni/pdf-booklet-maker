@@ -59,18 +59,6 @@ export const lavthavtiVikrala: DevotionalDocument = {
       mr: 'सोमवारची शिवपूजा, महाशिवरात्री आणि रोजच्या गणेशोत्सव आरतीत गणपती आरतीनंतर लगेच म्हटली जाते.',
     },
     traditionalSequenceNextSlug: 'durga-mata-ki-aarti-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'mantrapdf',
-        slug: 'mahamrityunjaya-mantra-pdf',
-        label: 'Pair with Mahamrityunjaya Mantra on MantraPDF',
-        labelByLocale: {
-          hi: 'महामृत्युंजय मंत्र (MantraPDF) जोड़ें',
-          mr: 'महामृत्युंजय मंत्र (MantraPDF) जोडा',
-        },
-        url: 'https://mantrapdf.in/',
-      },
-    ],
     scienceAndMindfulnessNote: 'Clear poetic imagery paired with steady rhythmic cadence channels attention into quiet devotion.',
     scienceAndMindfulnessNoteByLocale: {
       hi: 'सजीव काव्य बिंब और लयबद्ध ताल मन को भटकाव से निकालकर शांत शिव भक्ति में केंद्रित करती है।',

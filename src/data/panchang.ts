@@ -28,6 +28,6 @@ export function resolveTodayPanchang(date = new Date(), locale: SiteLocale = 'en
     heading: `${dayLabel} · ${titleLabel}`,
     subtitle: 'Ordered Aarti sequence ready for hands-free reading or 1-click booklet PDF.',
     slugs: vaar.slugs,
-    festivalUrl: vaar.festivalSlug ? `/festival/${vaar.festivalSlug}` : '/booklet-builder',
+    builderUrl: `/booklet-builder/?kit=${vaar.slugs.join(',')}`,
   };
 }

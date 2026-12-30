@@ -62,28 +62,6 @@ export const jaiAmbeGauri: DevotionalDocument = {
       mr: 'नवरात्रीतील संध्याकाळच्या पूजेत, मंगळवार व शुक्रवारी श्री दुर्गा देवीसमोर गायली जाते.',
     },
     traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'laxmi-ji-ki-aarti-pdf',
-        label: 'Include Laxmi Ji Ki Aarti for Diwali & Friday Kits',
-        labelByLocale: {
-          hi: 'लक्ष्मी जी की आरती जोड़ें',
-          mr: 'शुक्रवार व दिवाळीसाठी लक्ष्मी आरती जोडा',
-        },
-        url: 'https://aartipdf.in/laxmi-ji-ki-aarti-pdf',
-      },
-      {
-        domain: 'mantrapdf',
-        slug: 'sri-suktam-pdf',
-        label: 'Pair with Rigvedic Sri Suktam on MantraPDF',
-        labelByLocale: {
-          hi: 'MantraPDF पर श्री सूक्तम जोड़ें',
-          mr: 'MantraPDF वर श्री सूक्त जोडा',
-        },
-        url: 'https://mantrapdf.in/sri-suktam-pdf',
-      },
-    ],
     scienceAndMindfulnessNote: 'Invocation of fearless Shakti transforms overwhelm during Navratri fasting into focused gratitude.',
     scienceAndMindfulnessNoteByLocale: {
       hi: 'नवरात्रि उपवास के दौरान माँ अंबे के दिव्य स्वरूप का गायन मन को शांत, कृतज्ञ और केंद्रित रखता है।',

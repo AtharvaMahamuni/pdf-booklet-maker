@@ -75,28 +75,6 @@ export const sukhkartaDukhharta: DevotionalDocument = {
       mr: 'प्रत्येक मराठी आरती क्रमाच्या सुरुवातीला शंकर, देवी व विठ्ठल आरतीपूर्वी सर्वप्रथम गायली जाते.',
     },
     traditionalSequenceNextSlug: 'lavthavti-vikrala-shiv-aarti-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'mantrapdf',
-        slug: 'ganpati-atharvashirsha-pdf',
-        label: 'Pair with Ganpati Atharvashirsha on MantraPDF',
-        labelByLocale: {
-          hi: 'गणपति अथर्वशीर्ष (MantraPDF) जोड़ें',
-          mr: 'गणपती अथर्वशीर्ष (MantraPDF) जोडा',
-        },
-        url: 'https://mantrapdf.in/',
-      },
-      {
-        domain: 'bhajanpdf',
-        slug: 'haripath-abhang-pdf',
-        label: 'Continue with Haripath on BhajanPDF',
-        labelByLocale: {
-          hi: 'BhajanPDF पर हरिपाठ पढ़ें',
-          mr: 'BhajanPDF वर हरिपाठ वाचा',
-        },
-        url: 'https://bhajanpdf.in/',
-      },
-    ],
     scienceAndMindfulnessNote:
       'Sung aloud in chorus with steady clap rhythm (taal), group Aarti builds warmth and shared calm across generations.',
     scienceAndMindfulnessNoteByLocale: {

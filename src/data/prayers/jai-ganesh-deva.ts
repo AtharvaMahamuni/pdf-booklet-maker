@@ -59,18 +59,6 @@ export const jaiGaneshDeva: DevotionalDocument = {
       mr: 'दैनंदिन पूजा आणि गणेश चतुर्थी उत्सवाच्या सुरुवातीस गायली जाते.',
     },
     traditionalSequenceNextSlug: 'shiv-ji-ki-aarti-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'mantrapdf',
-        slug: 'ganpati-atharvashirsha-pdf',
-        label: 'Pair with Ganpati Atharvashirsha on MantraPDF',
-        labelByLocale: {
-          hi: 'गणपति अथर्वशीर्ष (MantraPDF) जोड़ें',
-          mr: 'गणपती अथर्वशीर्ष (MantraPDF) जोडा',
-        },
-        url: 'https://mantrapdf.in/',
-      },
-    ],
     scienceAndMindfulnessNote:
       'Repetitive chorus lines make group participation effortless for children and elders alike.',
     scienceAndMindfulnessNoteByLocale: {

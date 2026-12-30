@@ -61,28 +61,6 @@ export const hanumanLalaAarti: DevotionalDocument = {
       mr: 'मंगळवार, शनिवार आणि हनुमान जयंतीला हनुमान चालीसा पठणानंतर त्वरित गायली जाते.',
     },
     traditionalSequenceNextSlug: 'mantra-pushpanjali-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'hanuman-chalisa-pdf',
-        label: 'Read Hanuman Chalisa before Hanuman Aarti',
-        labelByLocale: {
-          hi: 'हनुमान आरती से पहले हनुमान चालीसा पढ़ें',
-          mr: 'आरतीपूर्वी हनुमान चालीसा वाचा',
-        },
-        url: 'https://aartipdf.in/hanuman-chalisa-pdf',
-      },
-      {
-        domain: 'mantrapdf',
-        slug: 'sankat-mochan-hanuman-ashtak-pdf',
-        label: 'Pair with Sankat Mochan Hanuman Ashtak on MantraPDF',
-        labelByLocale: {
-          hi: 'संकटमोचन हनुमानाष्टक (MantraPDF) जोड़ें',
-          mr: 'संकटमोचन हनुमानाष्टक (MantraPDF) जोडा',
-        },
-        url: 'https://mantrapdf.in/sankat-mochan-hanuman-ashtak-pdf',
-      },
-    ],
     scienceAndMindfulnessNote: 'Reciting heroic Hanuman verses aloud counters lethargy, dispels fear, and fosters steady mental resolve.',
     scienceAndMindfulnessNoteByLocale: {
       hi: 'ओजस्वी हनुमान आरती का सस्वर गायन आलस्य व भय दूर कर मन में दृढ़ संकल्प जागृत करता है।',

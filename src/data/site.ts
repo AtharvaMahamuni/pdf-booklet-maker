@@ -8,16 +8,4 @@ export const SITE_CONFIG = {
   authorName: 'Atharva Mahamuni',
   authorHandle: '@athmatwt',
   gaMeasurementId: 'G-YZQ2W7JVY2',
-  siblings: {
-    mantrapdf: {
-      name: 'MantraPDF.in',
-      url: 'https://mantrapdf.in/',
-      tagline: 'Vedic Mantras, Stotras & 11x/21x Avartan Counter',
-    },
-    bhajanpdf: {
-      name: 'BhajanPDF.in',
-      url: 'https://bhajanpdf.in/',
-      tagline: 'Sant Vani Abhangs, Bhajans & Satsang Songbooks',
-    },
-  },
 } as const;
