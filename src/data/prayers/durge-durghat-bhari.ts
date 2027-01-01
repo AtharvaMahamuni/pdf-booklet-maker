@@ -19,10 +19,10 @@ export const durgeDurghatBhari: DevotionalDocument = {
     en: 'Durga Mata / Devi Aarti PDF: Durge Durghat Bhari',
   },
   seoTitles: {
-    en: 'Durga Mata Devi Aarti PDF: Durge Durghat Bhari Lyrics & Print | AartiPDF',
-    hi: 'दुर्गे दुर्घट भारी देवी आरती PDF: हिंदी व मराठी पाठ | AartiPDF',
-    mr: 'दुर्गे दुर्घट भारी देवीची आरती मराठी PDF (संपूर्ण) | AartiPDF',
-    hinglish: 'Durge Durghat Bhari Devi Aarti Lyrics & Free PDF | AartiPDF',
+    en: 'Durge Durghat Bhari: Durga Aarti PDF | AartiPDF',
+    hi: 'दुर्गे दुर्घट भारी: दुर्गा आरती PDF | AartiPDF',
+    mr: 'दुर्गे दुर्घट भारी: देवीची आरती मराठी PDF | AartiPDF',
+    hinglish: 'Durge Durghat Bhari: Durga Aarti PDF | AartiPDF',
   },
   seoDescriptions: {
     en: 'Read and download Durge Durghat Bhari Devi Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English for Navratri and Friday puja.',

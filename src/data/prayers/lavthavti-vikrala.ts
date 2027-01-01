@@ -20,10 +20,10 @@ export const lavthavtiVikrala: DevotionalDocument = {
     en: 'Lavthavti Vikrala Shiv Aarti PDF',
   },
   seoTitles: {
-    en: 'Lavthavti Vikrala Shiv Aarti PDF: Marathi, Hindi & Meaning | AartiPDF',
-    hi: 'लवथवती विक्राळा शिव आरती PDF: हिंदी व मराठी अर्थ | AartiPDF',
-    mr: 'लवथवती विक्राळा शंकराची आरती मराठी PDF (संपूर्ण) | AartiPDF',
-    hinglish: 'Lavthavti Vikrala Shiv Aarti PDF in Marathi & Hinglish | AartiPDF',
+    en: 'Lavthavti Vikrala: Shiv Aarti Marathi PDF | AartiPDF',
+    hi: 'लवथवती विक्राळा शिव आरती हिंदी व मराठी PDF',
+    mr: 'लवथवती विक्राळा शंकराची आरती मराठी PDF | AartiPDF',
+    hinglish: 'Lavthavti Vikrala: Shiv Aarti Marathi PDF | AartiPDF',
   },
   seoDescriptions: {
     en: 'Read and download Lavthavti Vikrala Shiv Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English with Bhavarth.',

@@ -59,9 +59,9 @@ export const SITE_UI = {
     customizePdfHeading: 'Customize & Download Vector A4 PDF',
     customizePdfSub:
       'Generate a crisp A4 Aarti sheet or bundle multiple Aartis with a custom family header, 100% client-side.',
-    homeSeoTitle: 'AartiPDF.in: Ganesh Ji Ki Aarti PDF, Shiv Aarti & Puja Booklets',
+    homeSeoTitle: 'Aarti PDF: Ganpati, Shiv & Devi Aarti | AartiPDF',
     homeSeoDesc:
-      'Read and download Ganesh Ji Ki Aarti PDF (Jai Ganesh Deva & Sukhkarta Dukhharta), Shiv Aarti, and Devi Aarti in Hindi, Marathi, Hinglish, and English.',
+      'Read & download 1-page A4 Aarti PDFs: Ganpati Aarti (Sukhkarta Dukhharta & Jai Ganesh Deva), Shiv Aarti, Durga Aarti & Mantra Pushpanjali.',
   },
   hi: {
     navMain: 'आरती संग्रह',
@@ -84,9 +84,9 @@ export const SITE_UI = {
     customizePdfHeading: 'आरती का वेक्टर A4 PDF डाउनलोड करें',
     customizePdfSub:
       'हिंदी, मराठी, हिंग्लिश या द्विभाषी लेआउट और परिवार के नाम के साथ सुंदर A4 आरती PDF बनाएँ।',
-    homeSeoTitle: 'AartiPDF.in: गणेश जी की आरती PDF, शिव आरती व संपूर्ण आरती संग्रह हिंदी में',
+    homeSeoTitle: 'आरती PDF: गणेश जी, शिव व दुर्गा आरती | AartiPDF',
     homeSeoDesc:
-      'गणेश जी की आरती (जय गणेश देवा व सुखकर्ता दुःखहर्ता), शिव जी की आरती व मंत्रपुष्पांजलि हिंदी PDF डाउनलोड करें।',
+      'गणेश जी की आरती (जय गणेश देवा व सुखकर्ता दुःखहर्ता), शिव जी की आरती, दुर्गे दुर्घट भारी व मंत्रपुष्पांजलि १-पेज हिंदी PDF डाउनलोड करें।',
   },
   mr: {
     navMain: 'आरती संग्रह',
@@ -109,9 +109,9 @@ export const SITE_UI = {
     customizePdfHeading: 'तुमची आरती वेक्टर PDF प्रत डाउनलोड करा',
     customizePdfSub:
       'मराठी बाळबोध, हिंदी किंवा द्विभाषी मांडणीत कौटुंबिक नावासह सुबक A4 PDF तयार करा.',
-    homeSeoTitle: 'AartiPDF.in: सुखकर्ता दुःखहर्ता गणपती आरती मराठी PDF व संपूर्ण आरती संग्रह',
+    homeSeoTitle: 'मराठी आरती संग्रह PDF: गणपती व देवी आरती | AartiPDF',
     homeSeoDesc:
-      'सुखकर्ता दुःखहर्ता गणपती आरती, लवथवती विक्राळा शिव आरती, दुर्गे दुर्घट भारी व मंत्रपुष्पांजली मराठी PDF.',
+      'मराठी आरती संग्रह PDF: सुखकर्ता दुःखहर्ता गणपती आरती, लवथवती विक्राळा शिव आरती, दुर्गे दुर्घट भारी व मंत्रपुष्पांजली मोफत डाउनलोड करा.',
   },
 } as const;
 

@@ -20,10 +20,10 @@ export const omJaiShivOmkara: DevotionalDocument = {
     en: 'Shiv Ji Ki Aarti PDF: Om Jai Shiv Omkara',
   },
   seoTitles: {
-    en: 'Shiv Ji Ki Aarti PDF: Om Jai Shiv Omkara Lyrics & Print | AartiPDF',
-    hi: 'शिव जी की आरती PDF: ॐ जय शिव ओंकारा (संपूर्ण हिंदी पाठ) | AartiPDF',
-    mr: 'ॐ जय शिव ओंकारा शिव आरती PDF (मराठी व हिंदी) | AartiPDF',
-    hinglish: 'Shiv Ji Ki Aarti Lyrics: Om Jai Shiv Omkara & Free PDF | AartiPDF',
+    en: 'Shiv Ji Ki Aarti: Om Jai Shiv Omkara PDF | AartiPDF',
+    hi: 'शिव आरती हिंदी PDF: ॐ जय शिव ओंकारा | AartiPDF',
+    mr: 'ॐ जय शिव ओंकारा: शिव आरती मराठी व हिंदी PDF',
+    hinglish: 'Shiv Ji Ki Aarti: Om Jai Shiv Omkara PDF | AartiPDF',
   },
   seoDescriptions: {
     en: 'Read and download Shiv Ji Ki Aarti PDF (Om Jai Shiv Omkara) in Hindi, Hinglish, Marathi, and English for Monday and Mahashivratri.',

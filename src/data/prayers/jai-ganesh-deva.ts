@@ -20,10 +20,10 @@ export const jaiGaneshDeva: DevotionalDocument = {
     en: 'Ganesh Ji Ki Aarti PDF: Jai Ganesh Deva',
   },
   seoTitles: {
-    en: 'Ganesh Ji Ki Aarti PDF: Jai Ganesh Deva Lyrics, Vidhi & Print | AartiPDF',
-    hi: 'गणेश जी की आरती PDF: जय गणेश देवा (संपूर्ण बोल, विधि व अर्थ) | AartiPDF',
-    mr: 'जय गणेश देवा गणपती आरती PDF (मराठी व हिंदी पाठ) | AartiPDF',
-    hinglish: 'Ganesh Ji Ki Aarti Lyrics: Jai Ganesh Deva & Free PDF | AartiPDF',
+    en: 'Ganesh Ji Ki Aarti: Jai Ganesh Deva PDF | AartiPDF',
+    hi: 'गणेश जी की आरती हिंदी PDF: जय गणेश देवा | AartiPDF',
+    mr: 'जय गणेश देवा आरती PDF (मराठी व हिंदी) | AartiPDF',
+    hinglish: 'Ganesh Ji Ki Aarti: Jai Ganesh Deva PDF | AartiPDF',
   },
   seoDescriptions: {
     en: 'Read and download Ganesh Ji Ki Aarti PDF (Jai Ganesh Jai Ganesh Deva) in Hindi, Hinglish, Marathi, and English with puja vidhi guide and crisp A4 print.',

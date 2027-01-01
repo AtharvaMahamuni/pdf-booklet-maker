@@ -18,10 +18,10 @@ export const mantraPushpanjali: DevotionalDocument = {
     en: 'Mantra Pushpanjali PDF: Closing Aarti Sequence',
   },
   seoTitles: {
-    en: 'Mantra Pushpanjali PDF: Sanskrit, Marathi, Meaning & Print | AartiPDF',
-    hi: 'मन्त्रपुष्पाञ्जलि PDF: संपूर्ण संस्कृत व हिंदी अर्थ | AartiPDF',
-    mr: 'मंत्रपुष्पांजली मराठी PDF: संपूर्ण आरती शेवट | AartiPDF',
-    hinglish: 'Mantra Pushpanjali Lyrics & PDF in Hindi, Marathi & Hinglish | AartiPDF',
+    en: 'Mantra Pushpanjali: Lyrics, Meaning & PDF | AartiPDF',
+    hi: 'मंत्रपुष्पांजलि PDF: संस्कृत व हिंदी अर्थ | AartiPDF',
+    mr: 'मंत्रपुष्पांजली मराठी PDF: संपूर्ण व अर्थ | AartiPDF',
+    hinglish: 'Mantra Pushpanjali: Lyrics, Meaning & PDF | AartiPDF',
   },
   seoDescriptions: {
     en: 'Read and download Mantra Pushpanjali PDF (Om Yajnena Yajnamayajanta) in Sanskrit, Marathi, Hinglish, and English.',

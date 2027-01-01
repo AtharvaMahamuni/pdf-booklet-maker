@@ -20,10 +20,10 @@ export const sukhkartaDukhharta: DevotionalDocument = {
     en: 'Sukhkarta Dukhharta Ganpati Aarti PDF',
   },
   seoTitles: {
-    en: 'Sukhkarta Dukhharta Ganpati Aarti PDF: Marathi, Hindi & Meaning | AartiPDF',
-    hi: 'सुखकर्ता दुःखहर्ता गणपति आरती PDF: हिंदी व मराठी अर्थ सहित | AartiPDF',
-    mr: 'सुखकर्ता दुःखहर्ता गणपती आरती मराठी PDF: संपूर्ण व अर्थ | AartiPDF',
-    hinglish: 'Sukhkarta Dukhharta Ganpati Aarti PDF in Marathi, Hindi & Hinglish | AartiPDF',
+    en: 'Sukhkarta Dukhharta: Ganpati Aarti PDF | AartiPDF',
+    hi: 'सुखकर्ता दुःखहर्ता: गणपति आरती PDF | AartiPDF',
+    mr: 'गणपती आरती मराठी PDF: सुखकर्ता दुःखहर्ता | AartiPDF',
+    hinglish: 'Sukhkarta Dukhharta: Ganpati Aarti PDF | AartiPDF',
   },
   seoDescriptions: {
     en: 'Read and download Sukhkarta Dukhharta Ganpati Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English with Bhavarth and custom family print.',

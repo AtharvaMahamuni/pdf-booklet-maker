@@ -10,10 +10,10 @@ export const GUIDES: GuideArticle[] = [
       hinglish: 'Ganesh Ji Ki Aarti Kaise Karein: Complete Order & Variant Guide',
     },
     seoTitles: {
-      en: 'Ganesh Ji Ki Aarti Guide: Complete Sequence, Timing & Variants | AartiPDF',
-      hi: 'गणेश जी की आरती कैसे करें: संपूर्ण विधि, समय व आरती क्रम | AartiPDF',
-      mr: 'गणपती आरती संपूर्ण क्रम: सुखकर्ता दुःखहर्ता व मंत्रपुष्पांजली विधी | AartiPDF',
-      hinglish: 'Ganesh Ji Ki Aarti Kaise Karein aur Ke Baad Kya Bolein | AartiPDF',
+      en: 'Ganesh Ji Ki Aarti Sequence & Timing Guide | AartiPDF',
+      hi: 'गणेश जी की आरती विधि, समय व क्रम | AartiPDF',
+      mr: 'गणपती आरती संपूर्ण क्रम व मंत्रपुष्पांजली | AartiPDF',
+      hinglish: 'Ganesh Ji Ki Aarti Sequence Guide | AartiPDF',
     },
     seoDescriptions: {
       en: 'Understand the difference between Hindi Jai Ganesh Deva and Marathi Sukhkarta Dukhharta, ideal aarti timing, and what to chant after Ganpati Aarti.',
@@ -181,16 +181,16 @@ export const GUIDES: GuideArticle[] = [
   {
     slug: 'durga-aarti-marathi-vs-hindi-navratri',
     titles: {
-      en: 'Durga Mata Ki Aarti: Durge Durghat Bhari vs Jai Ambe Gauri for Navratri',
+      en: 'Durge Durghat Bhari: Navratri Devi Aarti Guide & Sequence',
       hi: 'दुर्गा माता की आरती: नवरात्रि के लिए दुर्गे दुर्घट भारी व आरती क्रम',
       mr: 'नवरात्री देवी आरती: दुर्गे दुर्घट भारी व संपूर्ण आरती क्रम',
       hinglish: 'Durga Mata Ki Aarti: Durge Durghat Bhari & Navratri Sequence Guide',
     },
     seoTitles: {
-      en: 'Durga Mata Ki Aarti: Durge Durghat Bhari vs Jai Ambe Gauri | AartiPDF',
-      hi: 'दुर्गा माता की आरती PDF व नवरात्रि आरती क्रम की जानकारी | AartiPDF',
-      mr: 'दुर्गे दुर्घट भारी देवीची आरती: नवरात्री व शुक्रवार क्रम | AartiPDF',
-      hinglish: 'Durga Mata Ki Aarti PDF: Durge Durghat Bhari Navratri Guide | AartiPDF',
+      en: 'Durge Durghat Bhari: Navratri Aarti Guide | AartiPDF',
+      hi: 'दुर्गा आरती PDF व नवरात्रि आरती क्रम | AartiPDF',
+      mr: 'दुर्गे दुर्घट भारी: नवरात्री देवी आरती क्रम | AartiPDF',
+      hinglish: 'Durge Durghat Bhari Navratri Aarti Guide | AartiPDF',
     },
     seoDescriptions: {
       en: 'Understand the two classic Durga Aarti traditions in India (Marathi Durge Durghat Bhari by Sant Narahari and Hindi Jai Ambe Gauri) plus Navratri booklet steps.',
