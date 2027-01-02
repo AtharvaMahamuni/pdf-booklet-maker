@@ -17,16 +17,16 @@ export const lavthavtiVikrala: DevotionalDocument = {
     hi: 'लवथवती विक्राळा (शिव आरती)',
     mr: 'लवथवती विक्राळा (शंकराची आरती)',
     hinglish: 'Lavthavti Vikrala (Shiv Aarti)',
-    en: 'Lavthavti Vikrala Shiv Aarti PDF',
+    en: 'Lavthavti Vikrala Aarti: Marathi Shiv Aarti Lyrics & PDF',
   },
   seoTitles: {
-    en: 'Lavthavti Vikrala: Shiv Aarti Marathi PDF | AartiPDF',
+    en: 'Lavthavti Vikrala Aarti: Lyrics & PDF | AartiPDF',
     hi: 'लवथवती विक्राळा शिव आरती हिंदी व मराठी PDF',
     mr: 'लवथवती विक्राळा शंकराची आरती मराठी PDF | AartiPDF',
     hinglish: 'Lavthavti Vikrala: Shiv Aarti Marathi PDF | AartiPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Lavthavti Vikrala Shiv Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English with Bhavarth.',
+    en: 'Read Lavthavti Vikrala Aarti lyrics in Marathi, Hindi & English with meaning. Download Shiv Aarti Lavthavti Vikrala PDF for Monday & Mahashivratri.',
     hi: 'समर्थ रामदास रचित लवथवती विक्राळा शिव आरती हिंदी, मराठी व हिंग्लिश में पढ़ें और PDF डाउनलोड करें।',
     mr: 'समर्थ रामदास स्वामी रचित लवथवती विक्राळा शंकराची आरती मराठी बाळबोध PDF अर्थ व घंटी-शंखासह डाउनलोड करा.',
     hinglish: 'Lavthavti Vikrala Shiv Aarti lyrics aur free PDF Marathi, Hindi aur Hinglish mein download karein.',
@@ -72,9 +72,14 @@ export const lavthavtiVikrala: DevotionalDocument = {
   },
   qa: [
     {
-      question: 'Who composed Lavthavti Vikrala Shiv Aarti?',
+      question: 'Who wrote Lavthavti Vikrala Aarti?',
       answer:
-        'Lavthavti Vikrala Brahmandi Mala was composed in Marathi by 17th-century saint Samartha Ramdas Swami, whose signature line appears in the closing stanza ("Raghukulatilak Ramadasa antari").',
+        'Lavthavti Vikrala Brahmandi Mala (Shiv Aarti Lavthavti Vikrala) was composed in Marathi by 17th-century saint Samartha Ramdas Swami, whose signature line appears in the closing stanza ("Raghukulatilak Ramadasa antari").',
+    },
+    {
+      question: 'Can I read Lavthavti Vikrala Aarti lyrics in English and Marathi?',
+      answer:
+        'Yes. Use the tabs above to switch between full Lavthavti Vikrala lyrics in Marathi Balbodh, Hindi, Romanized Hinglish, and Lavthavti Vikrala Aarti lyrics in English with simple meaning.',
     },
     {
       question: 'What does Nilakantha refer to in Lavthavti Vikrala?',
@@ -104,7 +109,12 @@ export const lavthavtiVikrala: DevotionalDocument = {
       {
         question: 'लवथवती विक्राळा ही शंकराची आरती कोणी लिहिली आणि ती केव्हा म्हणतात?',
         answer:
-          'ही आरती समर्थ रामदास स्वामींनी रचली आहे. नित्य आरतीमध्ये सुखकर्ता दुःखहर्ता नंतर आणि सोमवार व महाशिवरात्रीस ती आवर्जून म्हटली जाते.',
+          'ही आरती समर्थ रामदास स्वामींनी रचली आहे. नित्य आरतीमध्ये सुखकर्ता दुःखहर्ता नंतर आणि सोमवार व महाशिवरात्रीस ही Lavthavti Vikrala Aarti Marathi आवर्जून म्हटली जाते.',
+      },
+      {
+        question: 'लवथवती विक्राळा आरतीचे संपूर्ण मराठी शब्द आणि PDF कसे मिळतील?',
+        answer:
+          'वरील टॅबमध्ये संपूर्ण Lavthavti Vikrala Aarti lyrics Marathi (Lavthavti Vikrala lyrics Marathi आणि Lavthavti Vikrala Aarti lyrics in Marathi) अर्थसह उपलब्ध आहेत. खालून प्रिंट-रेडी A4 PDF डाउनलोड करा.',
       },
       {
         question: 'आरतीत "नीळकंठ" नावाचा उल्लेख का आला आहे?',

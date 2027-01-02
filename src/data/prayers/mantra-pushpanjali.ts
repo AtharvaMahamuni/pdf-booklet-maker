@@ -15,7 +15,7 @@ export const mantraPushpanjali: DevotionalDocument = {
     hi: 'मन्त्रपुष्पाञ्जलि',
     mr: 'मंत्रपुष्पांजली',
     hinglish: 'Mantra Pushpanjali',
-    en: 'Mantra Pushpanjali PDF: Closing Aarti Sequence',
+    en: 'Mantra Pushpanjali: Full Lyrics, Meaning & PDF',
   },
   seoTitles: {
     en: 'Mantra Pushpanjali: Lyrics, Meaning & PDF | AartiPDF',
@@ -24,7 +24,7 @@ export const mantraPushpanjali: DevotionalDocument = {
     hinglish: 'Mantra Pushpanjali: Lyrics, Meaning & PDF | AartiPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Mantra Pushpanjali PDF (Om Yajnena Yajnamayajanta) in Sanskrit, Marathi, Hinglish, and English.',
+    en: 'Read full Mantra Pushpanjali lyrics (Om Yajnena Yajnamayajanta) in Sanskrit, Marathi & English with meaning. Free Mantra Pushpanjali PDF download.',
     hi: 'आरती के समापन हेतु संपूर्ण मन्त्रपुष्पाञ्जलि (ॐ यज्ञेन यज्ञमयजन्त) हिंदी व संस्कृत अर्थ सहित PDF डाउनलोड करें।',
     mr: 'आरतीच्या शेवटी म्हटली जाणारी संपूर्ण मंत्रपुष्पांजली मराठी, संस्कृत व हिंग्लिशमध्ये वाचा आणि PDF डाउनलोड करा.',
     hinglish: 'Mantra Pushpanjali lyrics aur PDF Hinglish, Hindi aur Marathi mein download karein.',
@@ -65,17 +65,17 @@ export const mantraPushpanjali: DevotionalDocument = {
     {
       question: 'What is Mantra Pushpanjali and why is it chanted after Aarti?',
       answer:
-        'Mantra Pushpanjali (Om Yajnena Yajnamayajanta) is a Vedic closing prayer chanted standing at the end of Aarti while holding flowers and unbroken rice (akshata) in cupped hands, offered at the deity altar as it ends.',
+        'Mantra Pushpanjali (Om Yajnena Yajnamayajanta) is a Vedic closing prayer chanted standing at the end of Ganpati, Shiv, or Devi Aarti (commonly called Ganpati Mantra Pushpanjali during Ganeshotsav) while holding flowers and unbroken rice (akshata) in cupped hands, offered at the altar as it ends.',
     },
     {
-      question: 'Which Veda is Mantra Pushpanjali taken from?',
+      question: 'Who wrote Mantra Pushpanjali and which Veda is it from?',
       answer:
-        'The opening verse "Om Yajnena Yajnamayajanta" comes from the Rigveda Purusha Sukta (10.90.16), and the succeeding Rajadhiraja Kubera and Svasti Samrajyam verses appear in the Taittiriya Aranyaka of the Krishna Yajurveda.',
+        'It has no single modern author; the opening verse "Om Yajnena Yajnamayajanta" comes from the Rigveda Purusha Sukta (10.90.16), and the succeeding Rajadhiraja Kubera and Svasti Samrajyam verses appear in the Taittiriya Aranyaka of the Krishna Yajurveda.',
     },
     {
-      question: 'What is the meaning of Om Yajnena Yajnamayajanta?',
+      question: 'What is the Mantra Pushpanjali meaning?',
       answer:
-        'It recalls how selfless offering upholds cosmic dharma and prays for wise self-governance (Svarajya), lawful prosperity, and harmonious peace across the earth.',
+        'It recalls how selfless offering upholds cosmic dharma and prays for wise self-governance (Svarajya), lawful prosperity, and harmonious peace across the earth. Full Mantra Pushpanjali lyrics and Mantra Pushpanjali lyrics in English appear in the reader tabs above.',
     },
     {
       question: 'Can I include Mantra Pushpanjali at the end of a custom Aarti PDF booklet?',
@@ -96,6 +96,11 @@ export const mantraPushpanjali: DevotionalDocument = {
         question: 'मंत्रपुष्पांजली कोणत्या वेदातून घेतली आहे आणि ती केव्हा म्हणतात?',
         answer:
           'मंत्रपुष्पांजलीतील पहिला मंत्र ऋग्वेदातून (१०.९०.१६) व पुढील भाग कृष्ण यजुर्वेदाच्या तैत्तिरीय आरण्यकातून असून सर्व आरत्या झाल्यावर हातात फुले धरून ती म्हटली जाते.',
+      },
+      {
+        question: 'संपूर्ण मंत्रपुष्पांजली मराठीत आणि PDF स्वरूपात कशी मिळेल?',
+        answer:
+          'वरील टॅबमध्ये संपूर्ण Mantra Pushpanjali Marathi (Mantra Pushpanjali in Marathi व Mantra Pushpanjali lyrics in Marathi) वाचा आणि खालून प्रिंट-रेडी मराठी PDF डाउनलोड करा.',
       },
     ],
     hinglish: [

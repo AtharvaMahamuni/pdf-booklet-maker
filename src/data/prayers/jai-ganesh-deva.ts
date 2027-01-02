@@ -17,16 +17,16 @@ export const jaiGaneshDeva: DevotionalDocument = {
     hi: 'गणेश जी की आरती (जय गणेश देवा)',
     mr: 'जय गणेश जय गणेश देवा (गणपती आरती)',
     hinglish: 'Ganesh Ji Ki Aarti (Jai Ganesh Deva)',
-    en: 'Ganesh Ji Ki Aarti PDF: Jai Ganesh Deva',
+    en: 'Ganesh Ji Ki Aarti: Jai Ganesh Deva Lyrics & PDF',
   },
   seoTitles: {
-    en: 'Ganesh Ji Ki Aarti: Jai Ganesh Deva PDF | AartiPDF',
+    en: 'Ganesh Ji Ki Aarti Lyrics: Jai Ganesh Deva PDF',
     hi: 'गणेश जी की आरती हिंदी PDF: जय गणेश देवा | AartiPDF',
     mr: 'जय गणेश देवा आरती PDF (मराठी व हिंदी) | AartiPDF',
     hinglish: 'Ganesh Ji Ki Aarti: Jai Ganesh Deva PDF | AartiPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Ganesh Ji Ki Aarti PDF (Jai Ganesh Jai Ganesh Deva) in Hindi, Hinglish, Marathi, and English with puja vidhi guide and crisp A4 print.',
+    en: 'Read full Ganesh Ji Ki Aarti lyrics (Jai Ganesh Jai Ganesh Deva) in Hindi, English & Marathi. Free Jai Ganesh Deva Aarti PDF download for daily puja.',
     hi: 'गणेश जी की आरती (जय गणेश जय गणेश देवा) संपूर्ण हिंदी बोल, आरती विधि और प्रिंट-रेडी PDF के साथ पढ़ें व डाउनलोड करें।',
     mr: 'जय गणेश जय गणेश देवा आरती मराठी, हिंदी व हिंग्लिशमध्ये वाचा आणि तात्काळ A4 PDF डाउनलोड करा.',
     hinglish: 'Ganesh Ji Ki Aarti (Jai Ganesh Jai Ganesh Deva) lyrics Hinglish, Hindi aur Marathi mein padhein aur free PDF download karein.',
@@ -70,7 +70,12 @@ export const jaiGaneshDeva: DevotionalDocument = {
     {
       question: 'What is the difference between Jai Ganesh Deva and Sukhkarta Dukhharta?',
       answer:
-        'Both are traditional Ganesh Aartis. Jai Ganesh Jai Ganesh Deva is the classic Hindi Aarti sung across North and Central India, while Sukhkarta Dukhharta (by Samartha Ramdas Swami) is the traditional Marathi Ganpati Aarti sung at the start of Maharashtra pujas.',
+        'Both are traditional Ganesh Aartis. Jai Ganesh Jai Ganesh Deva Aarti (Shri Ganesh Ji Ki Aarti) is the classic Hindi Aarti sung across North and Central India, while Sukhkarta Dukhharta (by Samartha Ramdas Swami) is the traditional Marathi Ganpati Aarti sung at the start of Maharashtra pujas.',
+    },
+    {
+      question: 'Can I read Jai Ganesh Deva Aarti lyrics in English and Hindi?',
+      answer:
+        'Yes. Switch tabs above for full Ganesh Ji Ki Aarti in Hindi, Hinglish, Marathi, or Jai Ganesh Deva Aarti lyrics in English with simple meaning (covering both Jai Ganesh Deva lyrics and every verse of the full Ganesh Ji Ki Aarti).',
     },
     {
       question: 'How and at what time should Ganesh Ji Ki Aarti be performed (vidhi & samay)?',
@@ -83,9 +88,9 @@ export const jaiGaneshDeva: DevotionalDocument = {
         'Conclude the Aarti with Mantra Pushpanjali (holding flowers), offer flowers at the altar, perform Pradakshina (slow circumambulation or bowing in place), and recite a short forgiveness prayer (Kshama Prarthana).',
     },
     {
-      question: 'Can I print Ganesh Ji Ki Aarti in large text for elders and temple groups?',
+      question: 'Can I download Jai Ganesh Deva Aarti PDF in large text for elders?',
       answer:
-        'Yes. Open the PDF Customizer below to choose a larger font size, pick Hindi, Hinglish, or Dual-Language layout, and download a crisp A4 PDF sheet.',
+        'Yes. Open the PDF Customizer below to pick a larger font size, choose Hindi, Hinglish, or Dual-Language layout, and download a crisp one-page Ganesh Ji Ki Aarti PDF (Jai Ganesh Deva Aarti PDF) sheet.',
     },
   ],
   qaByLocale: {
@@ -94,6 +99,11 @@ export const jaiGaneshDeva: DevotionalDocument = {
         question: 'गणेश जी की आरती कैसे और कितने बजे करनी चाहिए?',
         answer:
           'सुबह स्नान-पूजा के बाद और शाम को संध्या समय में मोदक या लड्डू का भोग लगाकर घी या कपूर के दीपक को दक्षिणावर्त घुमाते हुए गणेश जी की आरती करें।',
+      },
+      {
+        question: 'क्या यहाँ गणेश जी की आरती लिखित में (लिखी हुई) व PDF में उपलब्ध है?',
+        answer:
+          'जी हाँ, इस पृष्ठ पर संपूर्ण Ganesh Ji Ki Aarti in Hindi (Ganesh Ji Ki Aarti Hindi mein) तथा Ganesh Ji Ki Aarti lyrics in Hindi पढ़ सकते हैं। भक्त इसे अक्सर Ganesh Ji Ki Aarti likhi hui या Ganesh Ji Ki Aarti likhit mein खोजते हैं—नीचे से Ganesh Ji Ki Aarti PDF नि:शुल्क डाउनलोड करें।',
       },
       {
         question: 'गणेश जी की आरती के बाद क्या बोलना चाहिए?',

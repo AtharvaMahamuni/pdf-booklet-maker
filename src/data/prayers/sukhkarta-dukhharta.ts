@@ -17,18 +17,18 @@ export const sukhkartaDukhharta: DevotionalDocument = {
     hi: 'सुखकर्ता दुःखहर्ता (गणपति आरती)',
     mr: 'सुखकर्ता दुःखहर्ता (गणपती आरती)',
     hinglish: 'Sukhkarta Dukhharta (Ganpati Aarti)',
-    en: 'Sukhkarta Dukhharta Ganpati Aarti PDF',
+    en: 'Sukhkarta Dukhharta: Ganpati Aarti Lyrics & PDF',
   },
   seoTitles: {
-    en: 'Sukhkarta Dukhharta: Ganpati Aarti PDF | AartiPDF',
+    en: 'Ganpati Aarti: Sukhkarta Dukhharta PDF | AartiPDF',
     hi: 'सुखकर्ता दुःखहर्ता: गणपति आरती PDF | AartiPDF',
     mr: 'गणपती आरती मराठी PDF: सुखकर्ता दुःखहर्ता | AartiPDF',
     hinglish: 'Sukhkarta Dukhharta: Ganpati Aarti PDF | AartiPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Sukhkarta Dukhharta Ganpati Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English with Bhavarth and custom family print.',
+    en: 'Read full Ganpati Aarti lyrics (Sukhkarta Dukhharta) in Marathi, Hindi, and English with meaning. Free Ganpati Aarti PDF download and booklet print.',
     hi: 'समर्थ रामदास रचित सुखकर्ता दुःखहर्ता गणपति आरती हिंदी, मराठी व हिंग्लिश अर्थ सहित पढ़ें एवं A4 PDF डाउनलोड करें।',
-    mr: 'समर्थ रामदास स्वामी रचित संपूर्ण सुखकर्ता दुःखहर्ता गणपती आरती मराठी बाळबोध PDF अर्थ व घंटी-शंखासह डाउनलोड करा.',
+    mr: 'समर्थ रामदास स्वामी रचित संपूर्ण सुखकर्ता दुःखहर्ता गणपती आरती मराठी PDF अर्थ, घंटी-शंख व आरती संग्रह बुकलेटसह डाउनलोड करा.',
     hinglish: 'Sukhkarta Dukhharta Ganpati Aarti lyrics aur free PDF Marathi, Hindi aur Hinglish mein download karein.',
   },
   segments: [
@@ -94,6 +94,11 @@ export const sukhkartaDukhharta: DevotionalDocument = {
         'Sukhkarta Dukhharta Varta Vighnachi was composed in Marathi by 17th-century saint Samartha Ramdas Swami (noted in stanza 3: "Das Ramacha vaat pahe sadana") while visiting the Ashtavinayaka temple at Morgaon.',
     },
     {
+      question: 'Can I read Ganpati Aarti in Marathi, Hindi, and English with meaning?',
+      answer:
+        'Yes. Switch reader tabs above for the full Ganpati Aarti lyrics in Marathi Balbodh, Ganpati Aarti in Hindi, Romanized Hinglish, or Ganpati Aarti lyrics in English (Ganpati Aarti in English meaning and Bhavarth included).',
+    },
+    {
       question: 'What is the traditional Marathi Aarti sequence after Sukhkarta Dukhharta?',
       answer:
         'Families and Ganeshotsav mandals sing Sukhkarta Dukhharta first, followed by Lavthavti Vikrala (Shiv Aarti), Durge Durghat Bhari (Devi Aarti), Yuge Atthavis (Vitthal Aarti), and finish with Mantra Pushpanjali and Ghalin Lotangan.',
@@ -104,9 +109,9 @@ export const sukhkartaDukhharta: DevotionalDocument = {
         'It praises Lord Ganesha as the bestower of happiness and remover of sorrow, describing His vermilion paste (shendur), pearl necklace, diamond crown, and yellow silk attire while asking Him to protect devotees in difficulty.',
     },
     {
-      question: 'Can I bundle Sukhkarta Dukhharta with Shiv and Devi Aartis in one PDF?',
+      question: 'How do I make a full Ganpati Aarti PDF or Ganpati Aarti book PDF?',
       answer:
-        'Yes. Open the Bundle Thali PDF builder or use the PDF Customizer below to combine Ganpati, Shiv, Devi, and Mantra Pushpanjali into a single printable Marathi or bilingual booklet.',
+        'Use the PDF Customizer below for a quick Ganpati Aarti download (full Ganpati Aarti PDF), or open the Booklet Builder to combine Sukhkarta Dukhharta with Shiv, Devi, and Mantra Pushpanjali into a printable Ganpati Aarti book PDF.',
     },
   ],
   qaByLocale: {
@@ -132,6 +137,11 @@ export const sukhkartaDukhharta: DevotionalDocument = {
         question: 'गणपती आरतीनंतर कोणता पारंपरिक क्रम असतो?',
         answer:
           'सुखकर्ता दुःखहर्ता नंतर लवथवती विक्राळा (शंकराची आरती), दुर्गे दुर्घट भारी (देवीची आरती) आणि शेवटी मंत्रपुष्पांजली व घालीन लोटांगण म्हटले जाते.',
+      },
+      {
+        question: 'संपूर्ण गणपती आरती मराठी PDF आणि आरती संग्रह कसा डाउनलोड करावा?',
+        answer:
+          'वरील टॅबमधून संपूर्ण गणपती आरती मराठीत (full Ganpati Aarti Marathi, Ganpati Aarti in Marathi व Ganpati Aarti lyrics Marathi) वाचा आणि खालून full Ganpati Aarti Marathi PDF (Ganpati Aarti PDF Marathi) डाउनलोड करा किंवा Booklet Builder मधून मराठी आरती संग्रह बनवा.',
       },
     ],
     hinglish: [

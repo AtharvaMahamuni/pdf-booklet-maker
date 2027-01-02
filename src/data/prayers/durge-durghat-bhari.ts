@@ -16,18 +16,18 @@ export const durgeDurghatBhari: DevotionalDocument = {
     hi: 'दुर्गे दुर्घट भारी (दुर्गा देवी आरती)',
     mr: 'दुर्गे दुर्घट भारी (देवीची आरती)',
     hinglish: 'Durge Durghat Bhari (Devi Aarti)',
-    en: 'Durga Mata / Devi Aarti PDF: Durge Durghat Bhari',
+    en: 'Durge Durghat Bhari Aarti: Durga & Devi Aarti Lyrics PDF',
   },
   seoTitles: {
-    en: 'Durge Durghat Bhari: Durga Aarti PDF | AartiPDF',
+    en: 'Durge Durghat Bhari: Lyrics & Durga Aarti PDF | AartiPDF',
     hi: 'दुर्गे दुर्घट भारी: दुर्गा आरती PDF | AartiPDF',
     mr: 'दुर्गे दुर्घट भारी: देवीची आरती मराठी PDF | AartiPDF',
     hinglish: 'Durge Durghat Bhari: Durga Aarti PDF | AartiPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Durge Durghat Bhari Devi Aarti PDF in Marathi Balbodh, Hindi, Hinglish, and English for Navratri and Friday puja.',
+    en: 'Read full Durge Durghat Bhari lyrics in Marathi, Hindi & English with meaning. Free Durge Durghat Bhari Aarti PDF download for Navratri & Friday puja.',
     hi: 'संत नरहरि रचित दुर्गे दुर्घट भारी देवी आरती हिंदी, मराठी व हिंग्लिश में पढ़ें और PDF डाउनलोड करें।',
-    mr: 'नवरात्री व शुक्रवारसाठी संपूर्ण दुर्गे दुर्घट भारी देवीची आरती मराठी बाळबोध PDF अर्थ व घंटी-शंखासह डाउनलोड करा.',
+    mr: 'नवरात्री व शुक्रवारसाठी संपूर्ण दुर्गे दुर्घट भारी देवीची आरती मराठी PDF अर्थ व घंटी-शंखासह डाउनलोड करा.',
     hinglish: 'Durge Durghat Bhari (Devi Aarti) lyrics aur free PDF Marathi, Hindi aur Hinglish mein download karein.',
   },
   segments: [
@@ -73,7 +73,7 @@ export const durgeDurghatBhari: DevotionalDocument = {
     {
       question: 'Which Durga Mata Aarti is on this page?',
       answer:
-        'This page presents the classic Marathi Devi Aarti "Durge Durghat Bhari Tujvin Sansari", composed by Sant Narahari and sung across Maharashtra during Navratri, Fridays, and daily Ganeshotsav Aarti sequences.',
+        'This page presents the classic Marathi Devi Aarti "Durge Durghat Bhari Tujvin Sansari" (Durge Durghat Bhari Aarti), composed by Sant Narahari and sung across Maharashtra during Navratri, Fridays, and daily Ganeshotsav Aarti sequences.',
     },
     {
       question: 'Who wrote Durge Durghat Bhari and what does it mean?',
@@ -86,9 +86,9 @@ export const durgeDurghatBhari: DevotionalDocument = {
         'Sing it on Tuesdays, Fridays, Ashtami, all nine nights of Navratri, and as the third Aarti following Ganpati and Shiv Aarti before concluding with Mantra Pushpanjali.',
     },
     {
-      question: 'Can I download Durge Durghat Bhari PDF in Marathi Balbodh and Hinglish?',
+      question: 'Can I read Durge Durghat Bhari lyrics in English and download the PDF?',
       answer:
-        'Yes. Switch between Marathi Balbodh, Hindi, Hinglish, and English tabs above, or download a single Aarti sheet or Navratri booklet PDF below.',
+        'Yes. Switch tabs above for full Durge Durghat Bhari Aarti lyrics in Marathi Balbodh, Hindi, Hinglish, and Durge Durghat Bhari lyrics in English with simple meaning, then download a single Aarti sheet or Navratri booklet PDF below.',
     },
   ],
   qaByLocale: {
@@ -104,6 +104,11 @@ export const durgeDurghatBhari: DevotionalDocument = {
         question: 'दुर्गे दुर्घट भारी ही देवीची आरती कोणी लिहिली आणि केव्हा म्हणावी?',
         answer:
           'ही आरती संत नरहरी यांनी रचली असून नवरात्रीत, शुक्रवारी तसेच नित्य पूजेत गणपती व शंकराच्या आरतीनंतर म्हटली जाते.',
+      },
+      {
+        question: 'दुर्गे दुर्घट भारी आरतीचे मराठी शब्द आणि PDF कसे डाउनलोड करावे?',
+        answer:
+          'वरील टॅबमध्ये संपूर्ण Durge Durghat Bhari Aarti lyrics Marathi (Durge Durghat Bhari lyrics in Marathi) वाचा आणि खालून Durga Aarti in Marathi PDF नि:शुल्क डाउनलोड करा.',
       },
     ],
     hinglish: [

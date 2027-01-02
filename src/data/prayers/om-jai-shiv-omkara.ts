@@ -17,16 +17,16 @@ export const omJaiShivOmkara: DevotionalDocument = {
     hi: 'शिव जी की आरती (ॐ जय शिव ओंकारा)',
     mr: 'ॐ जय शिव ओंकारा (शिव आरती)',
     hinglish: 'Shiv Ji Ki Aarti (Om Jai Shiv Omkara)',
-    en: 'Shiv Ji Ki Aarti PDF: Om Jai Shiv Omkara',
+    en: 'Shivji Ki Aarti: Om Jai Shiv Omkara Lyrics & PDF',
   },
   seoTitles: {
-    en: 'Shiv Ji Ki Aarti: Om Jai Shiv Omkara PDF | AartiPDF',
+    en: 'Shiv Aarti: Om Jai Shiv Omkara Lyrics & PDF | AartiPDF',
     hi: 'शिव आरती हिंदी PDF: ॐ जय शिव ओंकारा | AartiPDF',
     mr: 'ॐ जय शिव ओंकारा: शिव आरती मराठी व हिंदी PDF',
     hinglish: 'Shiv Ji Ki Aarti: Om Jai Shiv Omkara PDF | AartiPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Shiv Ji Ki Aarti PDF (Om Jai Shiv Omkara) in Hindi, Hinglish, Marathi, and English for Monday and Mahashivratri.',
+    en: 'Read full Shiv Aarti lyrics (Om Jai Shiv Omkara / Shivji Ki Aarti) in Hindi, English, Hinglish & Marathi. Free Om Jai Shiv Omkara Aarti PDF download.',
     hi: 'शिव जी की आरती (ॐ जय शिव ओंकारा) संपूर्ण हिंदी बोल व प्रिंट-रेडी वेक्टर A4 PDF डाउनलोड करें।',
     mr: 'ॐ जय शिव ओंकारा ही शिव आरती मराठी, हिंदी व हिंग्लिशमध्ये वाचा आणि PDF डाउनलोड करा.',
     hinglish: 'Shiv Ji Ki Aarti (Om Jai Shiv Omkara) lyrics aur PDF Hinglish, Hindi aur Marathi mein download karein.',
@@ -66,9 +66,9 @@ export const omJaiShivOmkara: DevotionalDocument = {
   },
   qa: [
     {
-      question: 'When and how should Shiv Ji Ki Aarti (Om Jai Shiv Omkara) be performed?',
+      question: 'When and how should Shivji Ki Aarti (Om Jai Shiv Omkara) be performed?',
       answer:
-        'After offering jal (water), bilva patra, or white flowers during Shiva puja, light camphor or a ghee lamp and sing Om Jai Shiv Omkara standing respectfully. It is sung every Monday morning and evening, on Pradosh Vrat, and on Mahashivratri.',
+        'After offering jal (water), bilva patra, or white flowers during Shiva puja, light camphor or a ghee lamp and sing Om Jai Shiv Omkara Aarti standing respectfully. It is sung every Monday morning and evening, on Pradosh Vrat, and on Mahashivratri.',
     },
     {
       question: 'What is the difference between Om Jai Shiv Omkara and Lavthavti Vikrala?',
@@ -81,9 +81,9 @@ export const omJaiShivOmkara: DevotionalDocument = {
         'Ardhangi Dhara honors Shiva as Ardhanarishvara sharing His half with Goddess Parvati (Shakti), while Panchanan praises Sadashiva with five sacred faces symbolizing the five elements and directions.',
     },
     {
-      question: 'Can I download Om Jai Shiv Omkara PDF in Hinglish and Hindi?',
+      question: 'Can I read Shiv Aarti lyrics in English and download Shivji Ki Aarti PDF?',
       answer:
-        'Yes. Switch tabs above for Hindi, Hinglish, Marathi, or English meaning, adjust font size if needed, and download an A4 printout below.',
+        'Yes. Switch tabs above for full Shiv Aarti in Hindi, Hinglish, Marathi, or Om Jai Shiv Omkara lyrics in English and Shiv Aarti lyrics in English meaning, adjust font size if needed, and download a printable Shiv Aarti PDF—also searched as Om Jai Shiv Omkara PDF or Shivji Ki Aarti PDF—with full Shivji Ki Aarti lyrics below.',
     },
   ],
   qaByLocale: {
@@ -92,6 +92,11 @@ export const omJaiShivOmkara: DevotionalDocument = {
         question: 'शिव जी की आरती (ॐ जय शिव ओंकारा) कब और कैसे करनी चाहिए?',
         answer:
           'सोमवार, प्रदोष व्रत व महाशिवरात्रि पर भगवान शिव को जल व बेलपत्र अर्पित करने के बाद कपूर या घी का दीपक जलाकर ॐ जय शिव ओंकारा आरती गाएँ।',
+      },
+      {
+        question: 'क्या ॐ जय शिव ओंकारा लिखित में व हिंदी PDF में मिल जाएगी?',
+        answer:
+          'जी हाँ, ऊपर संपूर्ण Shiv Aarti in Hindi और Shiv Aarti lyrics in Hindi पढ़ सकते हैं, जिन्हें भक्त Shivji Ki Aarti likhi hui या Shivji Ki Aarti likhit mein खोजते हैं। नीचे से Om Jai Shiv Omkara lyrics in Hindi PDF तथा Shiv Aarti PDF in Hindi नि:शुल्क डाउनलोड करें।',
       },
       {
         question: 'ॐ जय शिव ओंकारा में "अर्द्धांगी धारा" का क्या अर्थ है?',
